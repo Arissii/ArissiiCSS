@@ -489,7 +489,7 @@ you can copy and paste for more caves or mounds than what's provided
 /* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
 
 div.cave-grid>img {
-content: url('https://images.pexels.com/photos/14155522/pexels-photo-14155522.jpeg')!important;
+content: url('https://static.lioden.com/images/items/Other/app_kimanmarks.png')!important;
 width: 75px;
 height: 75x;
 border: none !important;
@@ -498,7 +498,7 @@ border-radius: 8px !important;}
 /* If you want all your caves to have the same image, use this */
 
 div.cave-grid>img[src$="cavedefault.jpg"] {
-content: url('https://images.pexels.com/photos/14155522/pexels-photo-14155522.jpeg')!important;
+content: url('https://static.lioden.com/images/items/Other/app_kimanmarks.png')!important;
 width: 75px;
 height: 75x;
 border: none !important;
@@ -537,7 +537,7 @@ height: 75px; }
 /* This changes unsorted beetle icon */
 
 div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('https://images.pexels.com/photos/14155522/pexels-photo-14155522.jpeg') !important;
+content:url('https://static.lioden.com/images/items/Other/app_mandarinmarks.png') !important;
 background-size: cover;
 width: 75px;
 height: 75x;
@@ -545,7 +545,7 @@ border: none !important;
 border-radius: 8px !important;} 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
-content:url('https://images.pexels.com/photos/14155522/pexels-photo-14155522.jpeg') !important;
+content:url('https://static.lioden.com/images/items/Other/app_mandarinmarks.png') !important;
 background-size: cover;
 width: 75px;
 height: 75x;
