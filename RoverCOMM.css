@@ -181,7 +181,7 @@ and danger the same color for best results
 (quick notice maybe? more research)*/
  
 .alert {
-background: rgba(213, 216, 231, 0.8) !important;
+background: rgba(254, 255, 255, 0.8) !important;
 color: #2C1511 !important;
 border: none !important;
 border-radius: 6px !important;
