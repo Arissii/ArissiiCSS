@@ -489,7 +489,7 @@ you can copy and paste for more caves or mounds than what's provided
 /* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
 
 div.cave-grid>img {
-content: url('https://static.lioden.com/images/items/Other/app_mandarinmarks.png')!important;
+content: url('https://images.unsplash.com/vector-1795095599925-d12b432d7c8c?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
 width: 75px;
 height: 75x;
 border: none !important;
@@ -498,7 +498,7 @@ border-radius: 8px !important;}
 /* If you want all your caves to have the same image, use this */
 
 div.cave-grid>img[src$="cavedefault.jpg"] {
-content: url('https://static.lioden.com/images/items/Other/app_mandarinmarks.png')!important;
+content: url('https://images.unsplash.com/vector-1795095599925-d12b432d7c8c?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
 width: 75px;
 height: 75x;
 border: none !important;
@@ -537,7 +537,7 @@ height: 75px; }
 /* This changes unsorted beetle icon */
 
 div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('https://static.lioden.com/images/items/Other/app_kimanmarks.png') !important;
+content:url('https://images.unsplash.com/vector-1795095599925-d12b432d7c8c?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') !important;
 background-size: cover;
 width: 75px;
 height: 75x;
@@ -545,7 +545,7 @@ border: none !important;
 border-radius: 8px !important;} 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
-content:url('https://static.lioden.com/images/items/Other/app_kimanmarks.png') !important;
+content:url('https://images.unsplash.com/vector-1795095599925-d12b432d7c8c?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') !important;
 background-size: cover;
 width: 75px;
 height: 75x;
@@ -680,7 +680,7 @@ Please do not remove credit
 
 /* king dynasty */
 img[src$="den_ancestors.png"] {
-content:url('https://static.lioden.com/images/items/Other/app_kimanmarks.png')!important;
+content:url('https://images.unsplash.com/vector-1795095599925-d12b432d7c8c?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
 width: 40px;
 height: 40px;
 border: none !important;
@@ -690,7 +690,7 @@ border-radius: 8px !important;
 
 /* pride dynasty */
 img[src$="ancestorsfem.png"] {
-content:url('https://static.lioden.com/images/items/Other/app_kimanmarks.png')!important;
+content:url('https://images.unsplash.com/vector-1795095599925-d12b432d7c8c?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
 width: 40px;
 height: 40px;
 border: none !important;
@@ -699,7 +699,7 @@ border-radius: 8px !important;
 
 /* achievements */
 img[src$="den_achievements.png"] {
-content:url('https://static.lioden.com/images/items/Other/app_kimanmarks.png')!important;
+content:url('https://images.unsplash.com/vector-1795095599925-d12b432d7c8c?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
 width: 40px;
 height: 40px;
 border: none !important;
@@ -709,7 +709,7 @@ border-radius: 8px !important;
 
 /* showcase */
 img[src$="den_showcase.png"] {
-content:url('https://static.lioden.com/images/items/Other/app_kimanmarks.png')!important;
+content:url('https://images.unsplash.com/vector-1795095599925-d12b432d7c8c?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
 width: 40px;
 height: 40px;
 border: none !important;
@@ -718,7 +718,7 @@ border-radius: 8px !important;
 
 /* beetle book */
 img[src$="den_beetlebook.png"] {
-content:url('https://static.lioden.com/images/items/Other/app_mandarinmarks.png')!important;
+content:url('https://images.unsplash.com/vector-1795095599925-d12b432d7c8c?q=80&w=1315&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
 width: 40px;
 height: 100%;
 border: none !important;
