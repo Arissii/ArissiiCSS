@@ -318,7 +318,7 @@ background-color: rgba(254, 255, 255, 0.9) !important;
 color: #7A3A30 !important; }
 .s-chat-message__pinned {
     background: rgba(254, 255, 255, 0.99) !important;
-    color: #HEX !important;
+    color: #2C1511 !important;
     border: none !important; }
 .s-chat-message_timestamp {
     color: #HEX !important; }
@@ -337,7 +337,7 @@ div#chatMessageContainer {
     border: none !important; }
 button#label_currentChannel {
     background: #HEX !important;
-    color: #HEX !important;
+    color: #2C1511 !important;
 border: none !important;
 border-radius: 5px !important; }
 
