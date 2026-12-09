@@ -38,12 +38,12 @@ Solid Dotted Dashed Double Groove Ridge Inset Outset Hidden None  */
  
 /* FONTS - Import from Google Fonts */
  
-@import url('https://fonts.googleapis.com/css2?family=Boogaloo&family=Cinzel+Decorative:wght@400;700;900&family=Odibee+Sans&family=Share+Tech&display=swap');
-body {font-family: "Odibee Sans", sans-serif;}
+@import url('https://fonts.googleapis.com/css2?family=Boogaloo&family=Cinzel+Decorative:wght@400;700;900&family=Kelly+Slab&family=Odibee+Sans&family=Share+Tech&display=swap');
+body {font-family: "Kelly Slab", sans-serif}
  
-.topbar {font-family: "Share Tech", sans-serif;}
+.topbar {font-family: "Kelly Slab", sans-serif}
  
-.navbar {font-family: "Share Tech", sans-serif;}
+.navbar {font-family: "Kelly Slab", sans-serif}
 
 /* BACKGROUNDS 
 The first one is for PC, the second is for mobile. You can also use an image in the second one
