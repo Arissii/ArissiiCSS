@@ -258,10 +258,7 @@ margin-top: 10px !important; }
 
  
 /* SIDE PANELS 
-
-These are the panels that contain the actual information
-on the right side of your page, so where your exp, impression, etc. bars
-are contained, where your event currency is displayed, etc. */
+tis where the event currency is displayed, etc. */
  
 .panel {
 background: #FCDAA3 !important;
@@ -271,10 +268,8 @@ border-radius: 8px !important;
 box-shadow: none !important;  }
    
 /*IMPRESSION / ALL PROGRESS Bars
-Unless you color the progress bars below, all progress bars will default
-to the colors you put here.
-Bars will also inherit the border-radius value from this one, so it's
-not needed to specify border-radius for all bars. */
+The first one makes all bars the same as it.
+Don't put HEXs in others then. */
 .progress-bar {
 background: #FEFFFF !important;
 background-image: url("https://www.transparenttextures.com/patterns/batthern.png");
@@ -399,7 +394,7 @@ Table - the background behind your table. You can make this a solid color by rep
 rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
  
 .table {
-background: rgba(252, 218, 163, 0.5);
+background: rgba(252, 218, 163, 0.75);
 border: none !important;
 border-collapse: separate;
 border-radius: 8px; }
