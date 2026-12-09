@@ -680,7 +680,7 @@ Please do not remove credit
 /* king dynasty */
 img[src$="den_ancestors.png"] {
 	content:url('https://static.lioden.com/images/items/Other/app_ancestralbody.png')!important;
-width: 100%;
+width: 45px;
 height: 45px;
 border: none !important;
 border-radius: 8px !important;
