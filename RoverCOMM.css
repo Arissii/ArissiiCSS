@@ -181,7 +181,7 @@ and danger the same color for best results
 (quick notice maybe? more research)*/
  
 .alert {
-background: rgba(213, 216, 231, 0.7) !important;
+background: rgba(213, 216, 231, 0.8) !important;
 color: #2C1511 !important;
 border: none !important;
 border-radius: 6px !important;
@@ -230,7 +230,7 @@ If you want the flippy floppy colors, where one is a little darker than the othe
 */
 
 div#commentBox {
-background: #C87641 !important;
+background: #FCDAA3 !important;
 border: none !important;
 border-radius: 12px !important;
 color: #2C1511 !important;}
@@ -310,11 +310,11 @@ s-chat-message_timestamp is the text that says how recently a message was posted
 */
  
 .s-chat-message:nth-child(even) {
-    background: rgba(254, 255, 255, 0.6) !important;
+    background: rgba(254, 255, 255, 0.8) !important;
 	color: #7A3A30 !important;
     border: none !important; }
 .s-chat-message:nth-child(odd) {
-background-color: rgba(254, 255, 255, 0.8) !important;
+background-color: rgba(254, 255, 255, 0.9) !important;
 color: #7A3A30 !important; }
 .s-chat-message__pinned {
     background: rgba(254, 255, 255, 0.99) !important;
@@ -382,7 +382,7 @@ view breeding requests, view user log, and view attack history buttons */
 .feature {
 background: #FCDAA3 !important;
 color: #2C1511 !important;
-border: 3px dashed #000000 !important;
+border: 0px none #000000 !important;
 border-radius: 8px !important;  }
 
 div.left {
@@ -454,7 +454,7 @@ otherwise it can make your navbar look weird.
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 display: none;}
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
-content: url('https://cdn-icons-png.flaticon.com/128/2862/2862478.png'); }
+content: url('blob:https://chatgpt.com/d495f554-fc7b-4440-b31e-79ef7644eb44.png'); }
  
 /* TEXT BOXES & BUTTONS -
 all text boxes and buttons will be whatever color you put in here
@@ -465,7 +465,7 @@ textarea, select, button.button, a.btn.btn-default.button {background: white !im
  
 input, textarea, select, button.button,
 a.btn.btn-default.button {
-background: rgba(18, 18, 20, 1) !important;
+background: #2C1511 !important;
 border: none !important;
 border-radius: 4px !important;
 color: #FEFFFF !important;
@@ -475,7 +475,7 @@ text-shadow: none !important; }
  
 .cave-grid,
 .mound-grid {
-background: rgba(18, 18, 20, 0.7) !important;
+background: rgba(254, 255, 255, 0.8) !important;
 color: #FEFFFF !important;
 border: none !important;
 border-radius: 8px !important; }
@@ -494,7 +494,7 @@ you can copy and paste for more caves or mounds than what's provided
 /* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
 
 div.cave-grid>img {
-content: url('https://i.postimg.cc/LXJ63Ksh/images-steamusercontent-q.jpg')!important;
+content: url('https://images.unsplash.com/photo-1592187325366-c03926535435?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D.png')!important;
 width: 260px;
 height: 90px;
 border: none !important;
@@ -503,7 +503,7 @@ border-radius: 8px !important;}
 /* If you want all your caves to have the same image, use this */
 
 div.cave-grid>img[src$="cavedefault.jpg"] {
-content: url('https://i.postimg.cc/LXJ63Ksh/images-steamusercontent-q.jpg')!important;
+content: url('https://images.unsplash.com/photo-1592187325366-c03926535435?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D.png')!important;
 width: 260px;
 height: 90px;
 border: none !important;
@@ -542,7 +542,7 @@ height: 75px; }
 /* This changes unsorted beetle icon */
 
 div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('https://i.postimg.cc/nhWW966p/images-steamusercontent-we.jpg') !important;
+content:url('https://images.unsplash.com/photo-1592187325039-452070327ada?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') !important;
 background-size: cover;
 width: 130px;
 height: 92x;
@@ -550,7 +550,7 @@ border: none !important;
 border-radius: 8px !important;} 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
-content:url('https://i.postimg.cc/nhWW966p/images-steamusercontent-we.jpg') !important;
+content:url('https://images.unsplash.com/photo-1592187325039-452070327ada?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') !important;
 background-size: cover;
 width: 130px;
 height: 92x;
@@ -578,7 +578,7 @@ table#pride.table .xsmall just puts the lion subtext back to its regular size, s
 .xsmalls earlier when fixing FAPA. you can remove this if you want the bigger text. */
 
 .featured-lion {
-background: rgba(18, 18, 20, 0.7) !important;
+background: rgba(254, 255, 255, 0.8) !important;
 color: #000000 !important;
 border: none !important;
 border-radius: 8px !important;
@@ -625,7 +625,7 @@ height: 250px; }
    
 .Box1 {
 float: left;
-background: #5B7E7A !important;
+background: #C87641 !important;
 color: #000000 !important;
 border: none !important;
 border-radius: 8px !important;
@@ -642,7 +642,7 @@ height: 250px; }
    
 .Box2 {
 float: right;
-background: #5B7E7A !important;
+background: #C87641 !important;
 color: #000000 !important;
 border: none !important;
 border-radius: 8px !important;
@@ -659,7 +659,7 @@ height: 250px; }
 	
 .Box3 {
 float: right;
-background: #5B7E7A !important;
+background: #C87641 !important;
 color: #000000 !important;
 border: none !important;
 border-radius: 8px !important;
@@ -684,7 +684,7 @@ Please do not remove credit
 
 /* king dynasty */
 img[src$="den_ancestors.png"] {
-	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+	content:url('https://images.unsplash.com/photo-1650684953842-8d05fe055e54?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
 	width: 240px;
 height: 90px;
 border: none !important;
@@ -694,7 +694,7 @@ border-radius: 8px !important;
 
 /* pride dynasty */
 img[src$="ancestorsfem.png"] {
-	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+	content:url('https://images.unsplash.com/photo-1650684953842-8d05fe055e54?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
 	width: 240px;
 height: 90px;
 border: none !important;
@@ -703,7 +703,7 @@ border-radius: 8px !important;
 
 /* achievements */
 img[src$="den_achievements.png"] {
-	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+	content:url('https://images.unsplash.com/photo-1650684953842-8d05fe055e54?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
 	width: 240px;
 height: 90px;
 border: none !important;
@@ -713,7 +713,7 @@ border-radius: 8px !important;
 
 /* showcase */
 img[src$="den_showcase.png"] {
-	content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+	content:url('https://images.unsplash.com/photo-1650684953842-8d05fe055e54?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
 	width: 240px;
 height: 90px;
 border: none !important;
@@ -722,7 +722,7 @@ border-radius: 8px !important;
 
 /* beetle book */
 img[src$="den_beetlebook.png"] {
-content:url('https://images.steamusercontent.com/ugc/17093097976612669536/DD3AEBF57529255E5E4E81A81D13ABDADDB34B24/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false')!important;
+content:url('https://images.unsplash.com/photo-1650684953842-8d05fe055e54?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D')!important;
 width: 240px;
 height: 90px;
 border: none !important;
@@ -733,12 +733,12 @@ border-radius: 8px !important;
 
 /* GOLD BEETLE */
 img[src$="gold.png"] {
-    content:url('https://static.lioden.com/images/layout/HeartShell.png')!important;
+    content:url('https://static.lioden.com/images/layout/icon_doubloon.png')!important;
     width:20px!important; }
  
 /* SILVER BEETLE */
 img[src$="silver.png"] {
-    content:url('https://static.lioden.com/images/shards.png')!important;
+    content:url('https://static.lioden.com/images/layout/nephelinefeather.png')!important;
     width:20px!important; }
 	
 /* CREDIT - no touchy this part, the code will work just fine */
