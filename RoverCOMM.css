@@ -679,7 +679,7 @@ Please do not remove credit
 
 /* king dynasty */
 img[src$="den_ancestors.png"] {
-content:url('https://static.lioden.com/images/items/Other/app_eggnog_markings.png')!important;
+content:url('https://imgur.com/d16GYDb.png')!important;
 width: 20px;
 height: 20x;
 border: none !important;
@@ -689,7 +689,7 @@ border-radius: 8px !important;}
 
 /* pride dynasty */
 img[src$="ancestorsfem.png"] {
-content:url('https://static.lioden.com/images/items/Other/app_ancestralbody.png')!important;
+content:url('https://imgur.com/d16GYDb.png')!important;
 width: 40px;
 height: 40x;
 border: none !important;
@@ -698,7 +698,7 @@ border-radius: 8px !important;
 
 /* achievements */
 img[src$="den_achievements.png"] {
-content:url('https://static.lioden.com/images/items/Other/app_ancestralbody.png')!important;
+content:url('https://imgur.com/d16GYDb.png')!important;
 width: 40px;
 height: 40x;
 border: none !important;
@@ -708,7 +708,7 @@ border-radius: 8px !important;
 
 /* showcase */
 img[src$="den_showcase.png"] {
-content:url('https://static.lioden.com/images/items/Other/app_ancestralbody.png')!important;
+content:url('https://imgur.com/d16GYDb.png')!important;
 width: 40px;
 height: 40x;
 border: none !important;
@@ -717,7 +717,7 @@ border-radius: 8px !important;
 
 /* beetle book */
 img[src$="den_beetlebook.png"] {
-content:url('https://static.lioden.com/images/items/Other/app_ancestralbody.png')!important;
+content:url('https://imgur.com/d16GYDb.png')!important;
 width: 40px;
 height: 40x;
 border: none !important;
