@@ -181,7 +181,7 @@ and danger the same color for best results
 (quick notice maybe? more research)*/
  
 .alert {
-background: rgba(252, 218, 163, 0,7) !important;
+background: rgba(254, 255, 255, 0.7) !important;
 color: #2C1511 !important;
 border: none !important;
 border-radius: 6px !important;
@@ -305,14 +305,14 @@ s-chat-message_timestamp is the text that says how recently a message was posted
 */
  
 .s-chat-message:nth-child(even) {
-    background: rgba(237, 210, 192, 0.8) !important;
+    background: rgba(254, 255, 255, 0.8) !important;
 	color: #7A3A30 !important;
     border: none !important; }
 .s-chat-message:nth-child(odd) {
-background-color: rgba(237, 210, 192, 0.9) !important;
+background-color: rgba(254, 255, 255, 0.9) !important;
 color: #7A3A30 !important; }
 .s-chat-message__pinned {
-    background: rgba(237, 210, 192, 0.99) !important;
+    background: rgba(254, 255, 255, 0.99) !important;
     color: #2C1511 !important;
     border: none !important; }
 .s-chat-message_timestamp {
