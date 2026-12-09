@@ -677,31 +677,31 @@ Codes may be edited, used in commissions or for personal use
 Please do not remove credit
 */
 
-/* king dynasty */
 
+/* king dynasty */
 img[src$="den_ancestors.png"] {
-content:url('https://imgur.com/d16GYDb.png')!important;
-width: 20px;
-height: 20x;
+content:url('https://static.lioden.com/images/items/Other/app_kimanmarks.png')!important;
+width: 40px;
+height: 40px;
 border: none !important;
-border-radius: 8px !important;}
+border-radius: 8px !important;
 
 }
 
 /* pride dynasty */
 img[src$="ancestorsfem.png"] {
-content:url('https://imgur.com/d16GYDb.png')!important;
+content:url('https://static.lioden.com/images/items/Other/app_kimanmarks.png')!important;
 width: 40px;
-height: 40x;
+height: 40px;
 border: none !important;
 border-radius: 8px !important;
 }
 
 /* achievements */
 img[src$="den_achievements.png"] {
-content:url('https://imgur.com/d16GYDb.png')!important;
+content:url('https://static.lioden.com/images/items/Other/app_kimanmarks.png')!important;
 width: 40px;
-height: 40x;
+height: 40px;
 border: none !important;
 border-radius: 8px !important;
 
@@ -709,23 +709,23 @@ border-radius: 8px !important;
 
 /* showcase */
 img[src$="den_showcase.png"] {
-content:url('https://imgur.com/d16GYDb.png')!important;
+content:url('https://static.lioden.com/images/items/Other/app_kimanmarks.png')!important;
 width: 40px;
-height: 40x;
+height: 40px;
 border: none !important;
 border-radius: 8px !important;
 }
 
 /* beetle book */
 img[src$="den_beetlebook.png"] {
-content:url('https://imgur.com/d16GYDb.png')!important;
+content:url('https://static.lioden.com/images/items/Other/app_kimanmarks.png')!important;
 width: 40px;
-height: 40x;
+height: 40px;
 border: none !important;
 border-radius: 8px !important;
 }
 
-*/
+
 
 /* GOLD BEETLE */
 img[src$="gold.png"] {
