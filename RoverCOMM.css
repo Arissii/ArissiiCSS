@@ -125,7 +125,7 @@ and how many days a lioness has left until heat in caves
 .navbar li a:hover affects when you hover over a section of your navbar  */
  
 .topbar {
-background: #C87641 !important;
+background: linear-gradient(to bottom, #C87641, #7A3A30) !important;
 color: #2C1511 !important;
 /* text-shadow:0.2px 0.2px 5px #fff, 0.2px 0.2px 5px #ccc; */
 border: none !important;
