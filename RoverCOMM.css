@@ -678,6 +678,7 @@ Please do not remove credit
 */
 
 /* king dynasty */
+/*
 img[src$="den_ancestors.png"] {
 content:url('https://imgur.com/d16GYDb.png')!important;
 width: 20px;
@@ -687,7 +688,7 @@ border-radius: 8px !important;}
 
 }
 
-/* pride dynasty */
+/* pride dynasty 
 img[src$="ancestorsfem.png"] {
 content:url('https://imgur.com/d16GYDb.png')!important;
 width: 40px;
@@ -696,7 +697,7 @@ border: none !important;
 border-radius: 8px !important;
 }
 
-/* achievements */
+/* achievements 
 img[src$="den_achievements.png"] {
 content:url('https://imgur.com/d16GYDb.png')!important;
 width: 40px;
@@ -706,7 +707,7 @@ border-radius: 8px !important;
 
 }
 
-/* showcase */
+/* showcase 
 img[src$="den_showcase.png"] {
 content:url('https://imgur.com/d16GYDb.png')!important;
 width: 40px;
@@ -715,7 +716,7 @@ border: none !important;
 border-radius: 8px !important;
 }
 
-/* beetle book */
+/* beetle book 
 img[src$="den_beetlebook.png"] {
 content:url('https://imgur.com/d16GYDb.png')!important;
 width: 40px;
@@ -724,7 +725,7 @@ border: none !important;
 border-radius: 8px !important;
 }
 
-
+*/
 
 /* GOLD BEETLE */
 img[src$="gold.png"] {
