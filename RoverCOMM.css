@@ -132,17 +132,17 @@ border: none !important;
 border-radius: 8px !important;  }
 
 .badge {
-background: #C87641 !important;
+background: linear-gradient(to bottom, #C87641, #7A3A30) !important;
 color: #2C1511 !important; }
  
 .navbar {
-background: #C87641 !important;
+background: linear-gradient(to bottom, #C87641, #7A3A30) !important;
 color: #2C1511 !important;
 border: none !important;
 border-radius: 8px !important; }
 
 .navbar li a:hover {
-background: #FCDAA3 !important;
+background: linear-gradient(to bottom, #C87641, #FCDAA3) !important;
 color: #000000 !important; 
 border: none !important;
 border-radius: 8px !important; }
@@ -276,7 +276,7 @@ to the colors you put here.
 Bars will also inherit the border-radius value from this one, so it's
 not needed to specify border-radius for all bars. */
 .progress-bar {
-background: #FEFFFF !important; 
+background: #FEFFFF linear-gradient(to bottom, #C87641, #FEFFFF) !important;
 background-image: url("https://www.transparenttextures.com/patterns/batthern.png");
 border-radius: 6px !important;
 color: #2C1511 !important;}
