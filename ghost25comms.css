@@ -392,7 +392,7 @@ Table - the background behind your table. You can make this a solid color by rep
 rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
  
 .table {
-background: rgba(46, 44, 29, 0.4);
+background: rgba(46, 44, 29, 0.6);
 border: none !important;
 border-collapse: separate;
 border-radius: 0px; }
@@ -574,7 +574,7 @@ border: none !important;
 border-radius: 8px !important;
 padding: 0;
 margin: 0 auto;
-max-width: 640px;
+max-width: 700px;
 font-weight: bold;
 font-size: 14px; }
 
