@@ -108,7 +108,7 @@ color: #827E3D !important;
 background: none !important; }
    
 a:hover {
-color: #2E2C1D !important; }
+color: #EBEBED !important; }
  
 /* MAIN PANEL - The panel in front of your background image. Usually a solid color on Lioden.
 You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
@@ -154,8 +154,8 @@ border: none !important;
 border-radius: 8px !important; }
 
 .navbar li a:hover {
-background: #0C0C08 !important;
-color: #54473B !important; 
+background: #2E2C1D !important;
+color: #AA9888 !important; 
 border: none !important;
 border-radius: 8px !important; }
 
@@ -174,15 +174,15 @@ box-shadow: none !important;
 border-top: none !important; }
 
  
-/* Bookmark Bar - aka breadcrumb, this is where your link path is shown */
+/* The bar with the credits and link path */
 
 .breadcrumb {
-background: #EA00FF !important;
-color: #000000 !important;
+background: #EBEBED !important;
+color: #0C0C08 !important;
 border: none !important;
 border-radius: 8px !important;} 
 .breadcrumb .active {
-color: #000000; }
+color: #0C0C08; }
  
 /* ALERTS 
 .alert is all alerts, only set this one if you want all alerts to be the same color
@@ -255,8 +255,8 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
 
 .panel {
-background-image: url("https://imgur.com/fK7dq2B.png") !important;
-color: #99826D !important;
+background-image: url("hhttps://images.unsplash.com/photo-1769031185750-17e50e35eb73?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D.png") !important;
+color: #D1CF9E !important;
 border: none !important;
 border-radius: 8px !important;
 box-shadow: none !important;  }
@@ -383,7 +383,7 @@ view breeding requests, view user log, and view attack history buttons */
 .feature {
 background: rgba(220, 222, 221, 0.9) !important;
 color: #99826D !important;
-border: 3px dashed #000000 !important;
+border: 3px none #000000 !important;
 border-radius: 8px !important;  }
 
 div.left {
@@ -646,7 +646,7 @@ overflow: hidden;
 margin-bottom: 10px;
 margin: 20px;
 transition: 1s }   
-.Box2:hover {
+.Box1:hover {
 overflow-y: auto;
 height: 250px; }
 /* second half box */	
@@ -664,7 +664,7 @@ overflow: hidden;
 margin-bottom: 10px;
 margin: 20px;
 transition: 1s }   
-.Box3:hover {
+.Box2:hover {
 overflow-y: auto;
 height: 250px; }
 
@@ -682,7 +682,7 @@ width: 100%;
 overflow: hidden;
 margin-bottom: 15px;
 transition: 1s }   
-.Box1:hover {
+.Box3:hover {
 overflow-y: auto;
 height: 250px; }
 
@@ -699,7 +699,7 @@ width: 100%;
 overflow: hidden;
 margin-bottom: 15px;
 transition: 1s }   
-.Box1:hover {
+.Box4:hover {
 overflow-y: auto;
 height: 250px; }
 
