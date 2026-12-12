@@ -465,7 +465,7 @@ a.btn.btn-default.button {
 background: #0C0C08 !important;
 border: none !important;
 border-radius: 4px !important;
-color: #EBEBED !important;
+color: #EBEBD5 !important;
 text-shadow: none !important; }
  
 /* CAVE NAMES - changes the color of of where cave names are displayed */
@@ -473,7 +473,7 @@ text-shadow: none !important; }
 .cave-grid,
 .mound-grid {
 background: rgba(18, 18, 20, 0.0) !important;
-color: #EBEBED !important;
+color: #EBEBD5 !important;
 border: none !important;
 border-radius: 8px !important; }
 
