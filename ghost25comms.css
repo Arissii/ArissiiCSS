@@ -82,16 +82,16 @@ H2 is not used anywhere in the default look unless you want to use it.
 H3 is used in the side bar (above the energy panel, achievement panel, etc. */
  
 h1 {
-color: #FEFFFF !important;
+color: #EBEBED !important;
 font-size: 64px;
 text-align: center !important;}
 
 h2 {
-color: #121214 !important;
+color: #D1CF9E !important;
 font-size: 24px;}
 
 h3 {
-color: #121214 !important;
+color: #D1CF9E !important;
 font-size: 18px;}
  
 /* LINKS
@@ -100,11 +100,11 @@ Plan accordingly. */
  
 a:link,
 a:visited {
-color: #121214 !important;
+color: #827E3D !important;
 background: none !important; }
    
 a:hover {
-color: #000000 !important; }
+color: #2E2C1D !important; }
  
 /* MAIN PANEL - The panel in front of your background image. Usually a solid color on Lioden.
 You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
@@ -118,8 +118,8 @@ border-radius: 8px; }
 background: none; } 
 */
 .container.main {
-background: radial-gradient(circle,rgba(69, 95, 92, 0.37) 0%, rgba(18, 18, 20, 0.58) 100%);
-border: #000000;
+background: radial-gradient(circle,rgba(25, 24, 16, 1) 0%, rgba(46, 44, 29, 0.84) 100%);
+border: #191810;
 box-shadow: none;
 border-radius: 8px; }
 .col-md-9 {
@@ -415,7 +415,7 @@ edit details, etc. */
 
 .top, .bottom, th {
 background: #5B7E7A !important;
-color: #FEFFFF !important;
+color: #EBEBED !important;
 border: none !important;
 border-radius: 8px !important; }
 
@@ -472,7 +472,7 @@ a.btn.btn-default.button {
 background: rgba(18, 18, 20, 1) !important;
 border: none !important;
 border-radius: 4px !important;
-color: #FEFFFF !important;
+color: #EBEBED !important;
 text-shadow: none !important; }
  
 /* CAVE NAMES - changes the color of of where cave names are displayed */
@@ -480,7 +480,7 @@ text-shadow: none !important; }
 .cave-grid,
 .mound-grid {
 background: rgba(18, 18, 20, 0.7) !important;
-color: #FEFFFF !important;
+color: #EBEBED !important;
 border: none !important;
 border-radius: 8px !important; }
 
