@@ -734,15 +734,6 @@ transition: 1s }
 overflow-y: auto;
 height: 250px; }
 
-/* GOLD BEETLE */
-img[src$="gold.png"] {
-    content:url('hlink')!important;
-    width:20px!important; }
- 
-/* SILVER BEETLE */
-img[src$="silver.png"] {
-    content:url('link')!important;
-    width:20px!important; }
 	
 /* CREDIT */
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
