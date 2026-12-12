@@ -35,6 +35,19 @@ Atticus (#198107)
 /* BORDERS 
 
 Solid Dotted Dashed Double Groove Ridge Inset Outset Hidden None  */
+
+
+
+/* IMPORTANT!!! */
+html,body {
+    width: 100%;
+    height: 100%;
+    margin: 0px;
+    padding: 0px;
+    overflow-x: hidden;
+}
+
+
  
 /* FONTS - Import from Google Fonts */
  
