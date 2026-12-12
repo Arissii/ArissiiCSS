@@ -69,11 +69,11 @@ background: url('https://imgur.com/fWncRQ3.png') center center fixed;
 background-size: cover;
 color: #EBEBED; } }
 
-@media (max-width: 1024px)
-body, html {
-/* height: 100%!important; */
-overflow: auto!important;
-max-height: 100% !important;
+html,body {
+    width: 100%;
+    height: 100%;
+    margin: 0px;
+    padding: 0px;
 }
 
 
@@ -188,8 +188,8 @@ border-top: none !important; }
 /* The bar with the credits and link path */
 
 .breadcrumb {
-background: #EBEBED !important;
-background-image: url("https://www.transparenttextures.com/patterns/asfalt-dark.png") !important;
+background: radial-gradient(circle,rgba(199, 199, 187, 1) 0%, rgba(248, 248, 241, 1) 100%) !important;
+background-image: url("link") !important;
 color: #0C0C08 !important;
 border: none !important;
 border-radius: 8px !important;} 
@@ -296,8 +296,8 @@ to the colors you put here.
 Bars will also inherit the border-radius value from this one, so it's
 not needed to specify border-radius for all bars. */
 .progress-bar {
-background: #EBEBED !important; 
-background-image: url("https://www.transparenttextures.com/patterns/asfalt-dark.png") !important;
+background: radial-gradient(circle,rgba(199, 199, 187, 1) 0%, rgba(248, 248, 241, 1) 100%); !important; 
+background-image: url("link") !important;
 border-radius: 6px !important;
 color: #99826D !important;}
 
