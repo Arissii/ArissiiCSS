@@ -258,7 +258,7 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
 
 .panel {
-background: #0C0C08 !important;
+background: #7D7A3B !important;
 color: #D1CF9E !important;
 border: none !important;
 border-radius: 8px !important;
@@ -374,13 +374,13 @@ div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
 view breeding requests, view user log, and view attack history buttons */
  
 .feature {
-background: rgba(25, 24, 16, 0.9) !important;
+background: rgba(209, 207, 158, 0.9) !important;
 color: #99826D !important;
 border: 3px none #000000 !important;
 border-radius: 8px !important;  }
 
 div.left {
-background: rgba(25, 24, 16, 0.9) !important;
+background: rgba(209, 207, 158, 0.9) !important;
 color: #99826D !important;
 border: none !important;
 border-radius: 8px !important; }
