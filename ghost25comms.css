@@ -395,7 +395,7 @@ rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
 background: rgba(46, 44, 29, 0.6);
 border: none !important;
 border-collapse: separate;
-border-radius: 0px; }
+border-radius: 8px; }
 
 /* .top is where your king's name is displayed
 .bottom is where your number of mutations within your pride is displayed
