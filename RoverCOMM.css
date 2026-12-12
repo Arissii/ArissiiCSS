@@ -54,13 +54,13 @@ BUT I recommend repeating patterns rather than full images. */
 body {
 background: url('https://images.unsplash.com/photo-1445570123738-861d5bbb99c9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D.png') center center fixed;
 background-size: 100%;
-color: #HEX; } }
+color: #FEFFFF; } }
 
 @media screen and (max-width: 600px){
 body {
 background: url('https://images.unsplash.com/photo-1445570123738-861d5bbb99c9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D.png') center center fixed;
 background-size: cover;
-color: #HEX; } }
+color: #FEFFFF; } }
 
 /* SCROLL BOXES */
  
