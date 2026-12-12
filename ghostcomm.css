@@ -104,7 +104,7 @@ Plan accordingly. */
  
 a:link,
 a:visited {
-color: #EBEBD5 !important;
+color: #FFFFFF !important;
 background: none !important; }
    
 a:hover {
@@ -258,7 +258,7 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
 
 .panel {
-background: #EBEBD5 !important;
+background: #D1CF9E !important;
 color: #0C0C08 !important;
 border: none !important;
 border-radius: 8px !important;
