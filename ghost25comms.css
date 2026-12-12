@@ -108,7 +108,7 @@ color: #827E3D !important;
 background: none !important; }
    
 a:hover {
-color: #EBEBED !important; }
+color: #000000 !important; }
  
 /* MAIN PANEL - The panel in front of your background image. Usually a solid color on Lioden.
 You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
@@ -122,7 +122,7 @@ border-radius: 8px; }
 background: none; } 
 */
 .container.main {
-background: radial-gradient(circle,rgba(25, 24, 16, 1) 0%, rgba(46, 44, 29, 0.84) 100%);
+background: radial-gradient(circle,rgba(25, 24, 16, 0.26) 0%, rgba(46, 44, 29, 0.72) 100%);
 border: #191810;
 box-shadow: none;
 border-radius: 8px; }
@@ -193,7 +193,7 @@ and danger the same color for best results
 (quick notice maybe? more research)*/
  
 .alert {
-background: rgba(220, 222, 221, 0.6) !important;
+background: #0C0C08 !important;
 color: #99826D !important;
 border: none !important;
 border-radius: 6px !important;
@@ -298,7 +298,7 @@ color: #99826D !important; }
 
 /* This is the background of the progress bars, aka the empty part. */
 .progress {
-background:  #334745;
+background:  #0C0C08;
 color: #99826D !important;
 border-radius: 6px !important;  }
  
@@ -462,7 +462,7 @@ otherwise it can make your navbar look weird.
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 display: none;}
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
-content: url('https://cdn-icons-png.flaticon.com/128/2862/2862478.png'); }
+content: url('https://imgur.com/6SV7lhD.png'); }
  
 /* TEXT BOXES & BUTTONS -
 all text boxes and buttons will be whatever color you put in here
@@ -597,7 +597,7 @@ font-weight: bold;
 font-size: 14px; }
 
 img[src*="cave/default"] {
-content: url('https://imgur.com/Z7SkiNS.png') !important;}
+content: url('https://imgur.com/RnrQ8vy.png') !important;}
 
 table#pride.table, table#pride.table a, table#pride.table a:visited {
 color: #000000 !important; }
@@ -605,7 +605,7 @@ color: #000000 !important; }
 table#pride.table .xsmall
 {font-size: 12px !important;}
 	
-/ * NO LINK UNDERLINE - This removes Link underlines at the links at the bottom of the page,
+/* NO LINK UNDERLINE - This removes Link underlines at the links at the bottom of the page,
 and removes link underlines from edit your details */
 		
 .footer a:link, .footer a:visited, .footer a:active {
@@ -633,7 +633,7 @@ height: 250px; }
    
 /* one half box */
 .Box1 {
-float: right;
+float: left;
 background: #5B7E7A !important;
 color: #000000 !important;
 border: none !important;
