@@ -36,10 +36,6 @@ Atticus (#198107)
 
 Solid Dotted Dashed Double Groove Ridge Inset Outset Hidden None  */
 
-
-
-
-
  
 /* FONTS - Import from Google Fonts */
  
@@ -68,8 +64,7 @@ color: #EBEBED; } }
 
 @media screen and (max-width: 600px){
 body {
-background: url('https://imgur.com/fWncRQ3.png') center center fixed !important;
-		background-image: #000000 center center fixed;
+background: url('https://imgur.com/fWncRQ3.png') center center fixed;
 background-size: cover;
 color: #EBEBED; } }
 
