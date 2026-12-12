@@ -258,7 +258,7 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
 
 .panel {
-background: #7D7A3B !important;
+background: #F8F8F1 !important;
 color: #D1CF9E !important;
 border: none !important;
 border-radius: 8px !important;
@@ -507,6 +507,7 @@ height: 90px;
 border: none !important;
 border-radius: 8px !important;}
 
+
 /* If you want each of your caves to have different pictures, use these, otherwise,
 delete, make sure to fill in the 'CAVEID' section */
 /*
@@ -525,15 +526,15 @@ height: auto !important; }
 
 /* This changes the image of each respective icon
 delete the width and height sections if you're using images that are 120 x 60*/
-/*
+
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
-content: url('IMG LINK')!important;
+content: url('https://imgur.com/0kjqzMG')!important;
 width: 75px;
 height: 75px; }
 div.cave-grid>img[src$="nestingbanner.png"] {
-	content: url('IMG LINK')!important; }
+	content: url('https://imgur.com/0kjqzMG')!important; }
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
-content: url('IMG LINK')!important;
+content: url('https://imgur.com/0kjqzMG')!important;
 width: 75px;
 height: 75px; }
 
