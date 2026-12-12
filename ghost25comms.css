@@ -188,7 +188,7 @@ border-top: none !important; }
 /* The bar with the credits and link path */
 
 .breadcrumb {
-background: radial-gradient(circle,rgba(199, 199, 187, 1) 0%, rgba(248, 248, 241, 1) 100%) !important;
+background: #F8F8F1 !important;
 background-image: url("link") !important;
 color: #0C0C08 !important;
 border: none !important;
@@ -296,7 +296,7 @@ to the colors you put here.
 Bars will also inherit the border-radius value from this one, so it's
 not needed to specify border-radius for all bars. */
 .progress-bar {
-background: radial-gradient(circle,rgba(199, 199, 187, 1) 0%, rgba(248, 248, 241, 1) 100%); !important; 
+background: #F8F8F1 !important; 
 background-image: url("link") !important;
 border-radius: 6px !important;
 color: #99826D !important;}
