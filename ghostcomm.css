@@ -195,7 +195,7 @@ and danger the same color for best results
 (quick notice maybe? more research)*/
  
 .alert {
-background: #0C0C08 !important;
+background: #1C1B0D !important;
 color: #99826D !important;
 border: none !important;
 border-radius: 6px !important;
@@ -420,7 +420,7 @@ border-radius: 8px !important;
 color: #99826D !important; }
 
 .inner-table .left {
-background: #0C0C08 !important;
+background: #1C1B0D !important;
 border-radius: 8px !important;  }
 
 .inner-table .right {
@@ -463,7 +463,7 @@ textarea, select, button.button, a.btn.btn-default.button {background: white !im
  
 input, textarea, select, button.button,
 a.btn.btn-default.button {
-background: #0C0C08 !important;
+background: #1C1B0D !important;
 border: none !important;
 border-radius: 4px !important;
 color: #EBEBD5 !important;
