@@ -178,6 +178,7 @@ border-top: none !important; }
 
 .breadcrumb {
 background: #EBEBED !important;
+background-image: url("https://www.transparenttextures.com/patterns/asfalt-dark.png") !important;
 color: #0C0C08 !important;
 border: none !important;
 border-radius: 8px !important;} 
@@ -223,7 +224,7 @@ If you want the flippy floppy colors, where one is a little darker than the othe
 div#commentBox {
 background: #2E2C1D !important;
 border: solid !important;
-border-color: #D1CF9E !important;
+border-color: #0C0C08 !important;
 border-radius: 12px !important;
 color: #EBEBD5 !important;}
 	
@@ -279,7 +280,7 @@ Bars will also inherit the border-radius value from this one, so it's
 not needed to specify border-radius for all bars. */
 .progress-bar {
 background: #EBEBED !important; 
-background-image: url("https://www.transparenttextures.com/patterns/batthern.png") !important;
+background-image: url("https://www.transparenttextures.com/patterns/asfalt-dark.png") !important;
 border-radius: 6px !important;
 color: #99826D !important;}
 
@@ -419,7 +420,7 @@ th is every other header on your den, like sparring table, reclaim left lions,
 edit details, etc. */
 
 .top, .bottom, th {
-background: #5B7E7A !important;
+background: #191810 !important;
 color: #EBEBED !important;
 border: none !important;
 border-radius: 8px !important; }
@@ -430,16 +431,16 @@ info about your den, like your territory, your king's stats, etc.
 .inner-table .right is used by the boxes next to the king's info, that displays the actual info. */
  
 .table .left {
-background: #5B7E7A;
-border-radius: 2px !important;
+background: #191810;
+border-radius: 8px !important;
 color: #99826D !important; }
 
 .inner-table .left {
-background: #334745 !important;
+background: #0C0C08 !important;
 border-radius: 8px !important;  }
 
 .inner-table .right {
-background: rgba(220, 222, 221, 0.6) !important;
+background: rgba(25, 24, 16, 0.7) !important;
 border-radius: 8px !important; 
 color: #99826D !important; } 
 
@@ -478,7 +479,7 @@ textarea, select, button.button, a.btn.btn-default.button {background: white !im
  
 input, textarea, select, button.button,
 a.btn.btn-default.button {
-background: rgba(18, 18, 20, 1) !important;
+background: #0C0C08 !important;
 border: none !important;
 border-radius: 4px !important;
 color: #EBEBED !important;
@@ -644,7 +645,7 @@ color: #EBEBED !important;
 border: none !important;
 border-radius: 8px !important;
 padding: 5px;
-float: right;
+float: left;
 height: 75px;
 width: 40%;
 overflow: hidden;
