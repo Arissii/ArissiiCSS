@@ -199,7 +199,7 @@ border-radius: 8px !important;}
 color: #0C0C08; }
 
 
-/* pagedoll */
+/* pagedoll 
 .container.main::after {
 content: "";
 background-image: url('https://imgur.com/HAqKrIl.png');
@@ -213,7 +213,7 @@ bottom: 0rem;
 z-index: 100;
 pointer-events:none;
 }
- 
+ */
 /* ALERTS 
 .alert is all alerts, only set this one if you want all alerts to be the same color
 .alert-success is the green one you see for hunting, patrolling, etc.
