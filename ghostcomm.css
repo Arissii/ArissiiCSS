@@ -185,21 +185,6 @@ border-radius: 8px !important;}
 .breadcrumb .active {
 color: #0C0C08; }
 
-
-/* pagedoll */
-.container.main::after {
-content: "";
-background-image: url('https://imgur.com/HAqKrIl.png');
-background-size: cover;
-position: fixed;
-display: block;
-height:200px;
-width:200px;
-right: 10px;
-bottom: 0rem;
-z-index: 100;
-pointer-events:none;
-}
  
 /* ALERTS 
 .alert is all alerts, only set this one if you want all alerts to be the same color
