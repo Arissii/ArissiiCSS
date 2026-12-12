@@ -462,7 +462,11 @@ otherwise it can make your navbar look weird.
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 display: none;}
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
-content: url('https://imgur.com/6SV7lhD.png'); }
+content: url('https://imgur.com/6SV7lhD.png'); 
+width: 120px
+height: 120px
+}
+
  
 /* TEXT BOXES & BUTTONS -
 all text boxes and buttons will be whatever color you put in here
