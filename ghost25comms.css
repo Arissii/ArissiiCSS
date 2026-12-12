@@ -70,14 +70,14 @@ background-size: cover;
 color: #EBEBED; } }
 
 
-html {
-height: 100% !important;
+html, body {
+  margin: 0; 
+  height: 100%; 
+  overflow: hidden;
 }
-
-body {
-min-height: 100% !important;
+::-webkit-scrollbar {
+  display: none;
 }
-
 
 /* SCROLL BOXES */
  
