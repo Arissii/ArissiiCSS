@@ -601,7 +601,8 @@ table#pride.table .xsmall just puts the lion subtext back to its regular size, s
 .featured-lion {
 background: rgba(18, 18, 20, 0.0) !important;
 color: #EBEBD5 !important;
-border: none !important;
+border: solid !important;
+border-color: #0C0C08 !important;
 border-radius: 8px !important;
 padding: 0;
 margin: 0 auto;
