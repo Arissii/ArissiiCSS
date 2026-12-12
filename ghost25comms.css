@@ -677,6 +677,7 @@ height: 75px;
 width: 45%;
 overflow: hidden;
 margin-bottom: 10px;
+margin-right: 5%;
 transition: 1s }   
 .Box2:hover {
 overflow-y: auto;
@@ -694,6 +695,7 @@ height: 75px;
 width: 45%;
 overflow: hidden;
 margin-bottom: 10px;
+margin-left: 5%;
 transition: 1s }   
 .Box3:hover {
 overflow-y: auto;
