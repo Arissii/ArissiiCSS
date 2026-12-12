@@ -630,7 +630,7 @@ height: 250px; }
 /* one half box */
 .Box1 {
 float: right;
-background: url("https://imgur.com/fK7dq2B.png") !important;
+background: #5B7E7A !important;
 color: #000000 !important;
 border: none !important;
 border-radius: 8px !important;
@@ -640,7 +640,7 @@ height: 75px;
 width: 45%;
 overflow: hidden;
 margin-bottom: 10px;
-margin-right: 5%;
+margin: 10px;
 transition: 1s }   
 .Box2:hover {
 overflow-y: auto;
@@ -658,7 +658,7 @@ height: 75px;
 width: 45%;
 overflow: hidden;
 margin-bottom: 10px;
-margin-left: 5%;
+margin: 10px;
 transition: 1s }   
 .Box3:hover {
 overflow-y: auto;
