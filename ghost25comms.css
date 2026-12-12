@@ -219,7 +219,7 @@ text-align: center !important;  }
 background: #HEX !important;
 color: #HEX !important;}
 .alert-danger {
-background: #HEX !important;
+background: #1C1B0D !important;
 color: #HEX !important;}
 .alert-success {
 background: #HEX !important;
@@ -488,7 +488,7 @@ text-shadow: none !important; }
  
 .cave-grid,
 .mound-grid {
-background: rgba(18, 18, 20, 0.0) !important;
+background: rgba(46, 44, 29, 0.8) !important;
 color: #EBEBD5 !important;
 border: none !important;
 border-radius: 8px !important; }
@@ -590,15 +590,15 @@ border: none !important;
 border-radius: 8px !important;
 padding: 0;
 margin: 0 auto;
-max-width: 800px;
+max-width: 640px;
 font-weight: bold;
 font-size: 14px; }
 
 img[src*="cave/default"] {
-content: url('https://imgur.com/RnrQ8vy.png') !important;}
+content: url('https://imgur.com/Z7SkiNS.png') !important;}
 
 table#pride.table, table#pride.table a, table#pride.table a:visited {
-color: #000000 !important; }
+color: #EBEBD5 !important; }
 
 table#pride.table .xsmall
 {font-size: 12px !important;}
