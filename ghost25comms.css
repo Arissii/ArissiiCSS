@@ -56,7 +56,13 @@ body {font-family: "Libre Baskerville", serif;}
 The first one is for PC, the second is for mobile. You can also use an image in the second one
 via replacing #HEX with url('IMG LINK') center center fixed;
 BUT I recommend repeating patterns rather than full images. */
- 
+
+
+body {
+background: #000000 center center fixed;
+background-size: 100%;
+
+
 @media screen and (min-width: 601px) { 
 body {
 background: url('https://imgur.com/fWncRQ3.png') center center fixed;
@@ -65,9 +71,10 @@ color: #EBEBED; } }
 
 @media screen and (max-width: 600px){
 body {
-background: url('https://imgur.com/fWncRQ3.png') center center fixed;
+background: url('https://imgur.com/fWncRQ3.png') center center fixed !important;
 background-size: cover;
 color: #EBEBED; } }
+
 
 
 /* SCROLL BOXES */
@@ -703,12 +710,6 @@ transition: 1s }
 .Box4:hover {
 overflow-y: auto;
 height: 250px; }
-
-
-body {
-background: #000000 center center fixed;
-background-size: 100%;
-
 	
 /* CREDIT */
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
