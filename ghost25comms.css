@@ -593,7 +593,7 @@ font-weight: bold;
 font-size: 14px; }
 
 img[src*="cave/default"] {
-content: url('IMG LINK') !important;}
+content: url('https://imgur.com/Z7SkiNS.png') !important;}
 
 table#pride.table, table#pride.table a, table#pride.table a:visited {
 color: #000000 !important; }
@@ -640,7 +640,7 @@ height: 75px;
 width: 45%;
 overflow: hidden;
 margin-bottom: 10px;
-margin: 15px;
+margin: 20px;
 transition: 1s }   
 .Box2:hover {
 overflow-y: auto;
@@ -650,7 +650,7 @@ height: 250px; }
 float: right;
 background: #5B7E7A !important;
 color: #000000 !important;
-border: ridge !important;
+border: none !important;
 border-radius: 8px !important;
 padding: 5px;
 float: right;
@@ -658,7 +658,7 @@ height: 75px;
 width: 45%;
 overflow: hidden;
 margin-bottom: 10px;
-margin: 15px;
+margin: 20px;
 transition: 1s }   
 .Box3:hover {
 overflow-y: auto;
