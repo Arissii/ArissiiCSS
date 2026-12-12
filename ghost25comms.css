@@ -58,9 +58,6 @@ via replacing #HEX with url('IMG LINK') center center fixed;
 BUT I recommend repeating patterns rather than full images. */
 
 
-body {
-background: #000000 center center fixed;
-background-size: 100%;
 
 
 @media screen and (min-width: 601px) { 
@@ -72,6 +69,7 @@ color: #EBEBED; } }
 @media screen and (max-width: 600px){
 body {
 background: url('https://imgur.com/fWncRQ3.png') center center fixed !important;
+		background-image: #000000 center center fixed;
 background-size: cover;
 color: #EBEBED; } }
 
