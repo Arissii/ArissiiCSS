@@ -70,14 +70,12 @@ background-size: cover;
 color: #EBEBED; } }
 
 
-@media only screen and (max-width: 600px){
- .degree{
-   min-width: 100%;
-   position: static; }
+html {
+height: 100% !important;
+}
 
- .div.degree div.course{
-   width: auto;
-   max-width: 100%; }
+body {
+min-height: 100% !important;
 }
 
 
