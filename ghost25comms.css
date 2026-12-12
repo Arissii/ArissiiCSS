@@ -221,26 +221,27 @@ If you want the flippy floppy colors, where one is a little darker than the othe
 */
 
 div#commentBox {
-background: #567673 !important;
-border: none !important;
+background: #2E2C1D !important;
+border: solid !important;
+border-color: #D1CF9E !important;
 border-radius: 12px !important;
-color: #99826D !important;}
+color: #EBEBD5 !important;}
 	
 .comment {     
 background: #HEX !important;
 border: none !important;
 border-bottom: none !important;
 border-radius: 0px !important;
-color: #99826D !important;
+color: #EBEBD5 !important;
 text-align: center !important;}
 .text-muted { 
-color: #99826D !important; }
+color: #EBEBD5 !important; }
 
 input.bad {
-background: #FEFFFF !important;
-color: #99826D !important;}
+background: #EBEBD5 !important;
+color: #0C0C08 !important;}
 input.bad a {
-color: #99826D !important; }
+color: #0C0C08 !important; }
 
 table#player.table hr {
 display: none !important; }
@@ -255,7 +256,7 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
 
 .panel {
-background-image: url("hhttps://images.unsplash.com/photo-1769031185750-17e50e35eb73?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D.png") !important;
+background: #0C0C08 !important;
 color: #D1CF9E !important;
 border: none !important;
 border-radius: 8px !important;
@@ -277,8 +278,8 @@ to the colors you put here.
 Bars will also inherit the border-radius value from this one, so it's
 not needed to specify border-radius for all bars. */
 .progress-bar {
-background: #DCDEDD !important; 
-background-image: url("https://www.transparenttextures.com/patterns/batthern.png");
+background: #EBEBED !important; 
+background-image: url("https://www.transparenttextures.com/patterns/batthern.png") !important;
 border-radius: 6px !important;
 color: #99826D !important;}
 
@@ -638,8 +639,8 @@ height: 250px; }
 /* one half box */
 .Box1 {
 float: left;
-background: #5B7E7A !important;
-color: #000000 !important;
+background: #191810 !important;
+color: #EBEBED !important;
 border: none !important;
 border-radius: 8px !important;
 padding: 5px;
@@ -655,8 +656,8 @@ height: 250px; }
 /* second half box */	
 .Box2 {
 float: right;
-background: #5B7E7A !important;
-color: #000000 !important;
+background: #191810 !important;
+color: #EBEBED !important;
 border: none !important;
 border-radius: 8px !important;
 padding: 5px;
@@ -673,8 +674,8 @@ height: 250px; }
 /* one huge box */
 .Box3 {
 float: left;
-background: #5B7E7A !important;
-color: #000000 !important;
+background: #191810 !important;
+color: #EBEBED !important;
 border: none !important;
 border-radius: 8px !important;
 padding: 5px;
@@ -690,8 +691,8 @@ height: 250px; }
 
 .Box4 {
 float: left;
-background: #5B7E7A !important;
-color: #000000 !important;
+background: #191810 !important;
+color: #EBEBED !important;
 border: none !important;
 border-radius: 8px !important;
 padding: 5px;
@@ -710,7 +711,7 @@ height: 250px; }
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
  
 .breadcrumb::after {
-content: "by Arissi(522711)";
+content: "by Arissi (#522711)";
 color: #000000;
 position: absolute;
 right: 15%;
