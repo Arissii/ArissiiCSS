@@ -172,7 +172,7 @@ color: #000000; }
 and danger the same color for best results */
  
 .alert {
-background: #EADDB9 !important;
+background: #EDE8E2 !important;
 color: #5C6F64 !important;
 border: solid #1F2322 !important;
 border-radius: 6px !important;
@@ -278,7 +278,7 @@ s-chat-message_timestamp - the text that says how recently a message was posted 
 	color: #FEFFFF !important;
     border: none !important; }
 .s-chat-message:nth-child(odd) {
-background-color: #90A297 !important;
+background-color: #667A6F !important;
 color: #FEFFFF !important; }
 .s-chat-message__pinned {
     background: #CA9F82 !important;
