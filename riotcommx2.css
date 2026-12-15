@@ -278,7 +278,7 @@ s-chat-message_timestamp - the text that says how recently a message was posted 
 	color: #FEFFFF !important;
     border: none !important; }
 .s-chat-message:nth-child(odd) {
-background-color: #667A6F !important;
+background-color: #667A6F945E38 !important;
 color: #FEFFFF !important; }
 .s-chat-message__pinned {
     background: #CA9F82 !important;
