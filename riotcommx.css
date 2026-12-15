@@ -120,8 +120,8 @@ background: none; }
 .topbar {
 background: #5C6F64 !important;
 color: #FEFFFF !important;
-border: none !important;
-border-radius: 8px !important;  }
+border: solid !important;
+border-radius: 4px !important;  }
 
 .badge {
 background: #5C6F64 !important;
@@ -178,10 +178,10 @@ border: solid #1F2322 !important;
 border-radius: 6px !important;
 text-align: center !important;  }
 .alert-warning {
-background: #90A297 !important;
+background: #EDE8E2 !important;
 color: #5C6F64 !important;}
 .alert-danger {
-background: #90A297 !important;
+background: #EDE8E2 !important;
 color: #5C6F64 !important;}
 .alert-success {
 background: #HEX !important;
@@ -346,7 +346,7 @@ view breeding requests, view user log, and view attack history buttons */
 .feature {
 background: #EADDB9 !important;
 color: #1F2322 !important;
-border: 3px dashed #HEX !important;
+border: none  !important;
 border-radius: 8px !important;  }
 
 div.left {
@@ -464,7 +464,7 @@ you can copy and paste for more caves or mounds than what's provided
 /* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
 
 div.cave-grid>img {
-content: url('https://imgur.com/SwrqvmT.png')!important;
+content: url('https://imgur.com/NqBVbXY.png')!important;
 width: 240px;
 height: 120px;
 border: none !important;
@@ -473,7 +473,7 @@ border-radius: 8px !important;}
 /* If you want all your caves to have the same image, use this */
 
 div.cave-grid>img[src$="cavedefault.jpg"] {
-content: url('https://imgur.com/SwrqvmT.png')!important;
+content: url('https://imgur.com/NqBVbXY.png')!important;
 width: 240px;
 height: 120px;
 border: none !important;
@@ -546,7 +546,7 @@ table#pride.table .xsmall just puts the lion subtext back to its regular size, s
 
 .featured-lion {
 background: rgba(31, 35, 34, 0.8) !important;
-color: #1F2322 !important;
+color: #FEFFFF !important;
 border: none !important;
 border-radius: 8px !important;
 padding: 0;
