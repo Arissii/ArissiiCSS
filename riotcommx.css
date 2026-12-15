@@ -120,7 +120,7 @@ background: none; }
 .topbar {
 background: #5C6F64 !important;
 color: #FEFFFF !important;
-border: solid !important;
+border: none !important;
 border-radius: 4px !important;  }
 
 .badge {
@@ -278,14 +278,14 @@ s-chat-message_timestamp - the text that says how recently a message was posted 
 	color: #FEFFFF !important;
     border: none !important; }
 .s-chat-message:nth-child(odd) {
-background-color: #5C6F64 !important;
+background-color: #90A297 !important;
 color: #FEFFFF !important; }
 .s-chat-message__pinned {
-    background: #HEX !important;
+    background: #CA9F82 !important;
     color: #FEFFFF !important;
     border: none !important; }
 .s-chat-message_timestamp {
-    color: #FEFFFF !important; }
+    color: #EDE8E2 !important; }
 
 	#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
 		background-color: #FEFFFF !important;
@@ -300,7 +300,7 @@ color: #FEFFFF !important; }
 div#chatMessageContainer {
     border: none !important; }
 button#label_currentChannel {
-    background: #HEX !important;
+    background: #CA9F82 !important;
     color: #FEFFFF !important;
 border: none !important;
 border-radius: 5px !important; }
@@ -310,7 +310,7 @@ color: #FEFFFF !important; }
 
 .s-chat-sidebar #fraChatChannelMenu,
 button.channelSwitcher, button.channelSwitcher.active {
-    background: #HEX !important;
+    background: #CA9F82 !important;
     color: #FEFFFF !important;
 border: none !important;
 border-radius: 5px !important;
@@ -318,7 +318,7 @@ box-shadow: none !important; }
 
 
 #fra_chatContainer .channelMenu .channelSwitcher:hover {
-		background: #HEX;}
+		background: #CA9F82;}
 html.nolayout {
 background: none !important; }
 
@@ -327,12 +327,12 @@ Keep border-top on div.emoteList.active::before as none, otherwise you'll
 have a super weird gap between the emotelist and the little triangle*/
 
 div.emoteList.active {
-  background: #HEX !important;
+  background: #EDE8E2 !important;
   border: 1px solid #HEX !important;
   box-shadow: none !important;
 }
 div.emoteList.active::before {
-background: #HEX;
+background: #EDE8E2;
 border-top: none !important;
 border: 1px solid #HEX !important; }
 
@@ -346,7 +346,7 @@ view breeding requests, view user log, and view attack history buttons */
 .feature {
 background: #EADDB9 !important;
 color: #1F2322 !important;
-border: none  !important;
+border: solid #5C6F64  !important;
 border-radius: 8px !important;  }
 
 div.left {
@@ -390,7 +390,7 @@ edit details, etc. */
 .top, .bottom, th {
 background: #CA9F82 !important;
 color: #FEFFFF !important;
-border: solid #FEFFFF !important;
+border: solid #EADDB9 !important;
 border-radius: 8px !important; }
 
 /* table.left - edit your details panel once open
