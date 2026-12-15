@@ -719,7 +719,7 @@ margin: auto;
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
  
 .breadcrumb::after {
-content: "by Arissi(522711)";
+content: "by Arissi (#522711)";
 color: #000000;
 position: absolute;
 right: 15%;
