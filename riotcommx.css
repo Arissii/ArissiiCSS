@@ -173,7 +173,7 @@ and danger the same color for best results */
  
 .alert {
 background: #EADDB9 !important;
-color: #FEFFFF !important;
+color: #5C6F64 !important;
 border: solid #1F2322 !important;
 border-radius: 6px !important;
 text-align: center !important;  }
@@ -345,7 +345,7 @@ view breeding requests, view user log, and view attack history buttons */
  
 .feature {
 background: #EADDB9 !important;
-color: #FEFFFF !important;
+color: #1F2322 !important;
 border: 3px dashed #HEX !important;
 border-radius: 8px !important;  }
 
@@ -466,7 +466,7 @@ you can copy and paste for more caves or mounds than what's provided
 div.cave-grid>img {
 content: url('https://imgur.com/SwrqvmT.png')!important;
 width: 260px;
-height: 90px;
+height: 100px;
 border: none !important;
 border-radius: 8px !important;}
 
@@ -475,7 +475,7 @@ border-radius: 8px !important;}
 div.cave-grid>img[src$="cavedefault.jpg"] {
 content: url('https://imgur.com/SwrqvmT.png')!important;
 width: 260px;
-height: 90px;
+height: 100px;
 border: none !important;
 border-radius: 8px !important;}
 
