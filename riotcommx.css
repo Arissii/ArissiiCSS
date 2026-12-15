@@ -157,7 +157,7 @@ border-top: none !important; }
 /* Bookmark Bar - link path + credits place */
 
 .breadcrumb {
-background: #EDE8E2 !important;
+background: #CD9773 !important;
 color: #000000 !important;
 border: solid #000000 !important;
 border-radius: 8px !important;} 
@@ -179,13 +179,13 @@ border-radius: 6px !important;
 text-align: center !important;  }
 .alert-warning {
 background: #90A297 !important;
-color: #FEFFFF !important;}
+color: #5C6F64 !important;}
 .alert-danger {
 background: #90A297 !important;
-color: #FEFFFF !important;}
+color: #5C6F64 !important;}
 .alert-success {
 background: #HEX !important;
-color: #FEFFFF !important;}
+color: #5C6F64 !important;}
 
 /*COMMENT BOX 
 div#CommentBox is the color of the ENTIRE BOX, without comments in it. it is also the container
@@ -465,8 +465,8 @@ you can copy and paste for more caves or mounds than what's provided
 
 div.cave-grid>img {
 content: url('https://imgur.com/SwrqvmT.png')!important;
-width: 260px;
-height: 100px;
+width: 240px;
+height: 120px;
 border: none !important;
 border-radius: 8px !important;}
 
@@ -474,8 +474,8 @@ border-radius: 8px !important;}
 
 div.cave-grid>img[src$="cavedefault.jpg"] {
 content: url('https://imgur.com/SwrqvmT.png')!important;
-width: 260px;
-height: 100px;
+width: 240px;
+height: 120px;
 border: none !important;
 border-radius: 8px !important;}
 
@@ -546,7 +546,7 @@ table#pride.table .xsmall just puts the lion subtext back to its regular size, s
 
 .featured-lion {
 background: rgba(31, 35, 34, 0.8) !important;
-color: #FEFFFF !important;
+color: #1F2322 !important;
 border: none !important;
 border-radius: 8px !important;
 padding: 0;
@@ -601,7 +601,7 @@ height: 250px; }
 /* one half box */
 .Box1 {
 float: left;
-background-image: url('https://imgur.com/YKXKFwi.png') !important;
+background: #1F2322 !important;
 color: #EBEBED !important;
 border: none !important;
 border-radius: 8px !important;
@@ -618,7 +618,7 @@ height: 250px; }
 /* second half box */	
 .Box2 {
 float: right;
-background-image: url('https://imgur.com/YKXKFwi.png') !important;
+background: #1F2322 !important;
 color: #EBEBED !important;
 border: none !important;
 border-radius: 8px !important;
@@ -636,7 +636,7 @@ height: 250px; }
 /* one huge box */
 .Box3 {
 float: left;
-background-image: url('https://imgur.com/YKXKFwi.png') !important;
+background: #1F2322 !important;
 color: #EBEBED !important;
 border: none !important;
 border-radius: 8px !important;
@@ -669,7 +669,7 @@ margin: auto;
 	img[src$="den_ancestors.png"] {
 		content: url('https://imgur.com/xNjmkQO.png')!important;
 		width: 240px;
-	height: auto;
+	height: 90px;
 	border: none !important;
 	border-radius: 8px !important;
 	
