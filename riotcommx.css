@@ -172,16 +172,16 @@ color: #000000; }
 and danger the same color for best results */
  
 .alert {
-background: #EDE8E2 !important;
+background: #CA9F82 !important;
 color: #5C6F64 !important;
 border: solid #1F2322 !important;
 border-radius: 6px !important;
 text-align: center !important;  }
 .alert-warning {
-background: #EDE8E2 !important;
+background: #CA9F82 !important;
 color: #5C6F64 !important;}
 .alert-danger {
-background: #EDE8E2 !important;
+background: #CA9F82 !important;
 color: #5C6F64 !important;}
 .alert-success {
 background: #HEX !important;
