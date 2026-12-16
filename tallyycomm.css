@@ -153,7 +153,7 @@ border-top: none !important; }
 /* Bookmark Bar - link path + credits place */
 
 .breadcrumb {
-background: #3E6564 !important;
+background: #4E2F24 !important;
 color: #D6C7C2 !important;
 border: none !important;
 border-radius: 8px !important;} 
@@ -216,7 +216,7 @@ For flippy floppy colors, where one is a little darker than the other, ONLY FILL
 .input.bad a is the color of the X inside of it */
 
 div#commentBox {
-background: #5D4137 !important;
+background: #4E2F24 !important;
 border: none !important;
 border-radius: 12px !important;
 color: #EFE9E7 !important;}
@@ -364,7 +364,7 @@ div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
 view breeding requests, view user log, and view attack history buttons */
  
 .feature {
-background: #linear-gradient(0deg,rgba(101, 140, 24, 0.75) 0%, rgba(42, 58, 10, 0.75) 100%) !important;
+background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%);
 color: #EFE9E7 !important;
 border: 3px dashed #5D4137 !important;
 border-radius: 8px !important;  }
@@ -575,14 +575,17 @@ border-bottom: none !important; }
 td.bottom a, th a {
 border-bottom: none !important; }
 
-/* Make containers hover
+ Make containers hover
 .dynastylist:hover,
 .feature:hover,
 .cave-grid:hover,
 .mound-grid:hover {
-  background: linear-gradient(180deg, rgba(25, 25, 25, 0.1) 0%, rgba(25, 25, 25, 0.1) 100%) !important;
-  border-color: #EFE9E7 !important;
-*/
+
+-webkit-box-shadow:0px 0px 83px 8px rgba(42,58,10,0.6);
+-moz-box-shadow: 0px 0px 83px 8px rgba(42,58,10,0.6);
+box-shadow: 0px 0px 83px 8px rgba(42,58,10,0.6);
+
+}
 
 /* BOXES
 do not give the box container a background.
