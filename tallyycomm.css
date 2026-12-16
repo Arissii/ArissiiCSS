@@ -40,13 +40,13 @@ The first one is for PC, the second is for mobile. */
 body {
 background: url('https://imgur.com/QSb2z1l.png') center center fixed;
 background-size: 100%;
-color: #E2EFD2; } }
+color: #EFE9E7; } }
 
 @media screen and (max-width: 600px){
 body {
 background: url('https://imgur.com/QSb2z1l.png') center center fixed;
 background-size: cover;
-color: #E2EFD2; } }
+color: #EFE9E7; } }
 
 
 /* SCROLL BOX */
@@ -69,32 +69,32 @@ H2 is not used anywhere in the default look unless you want to use it.
 H3 is used in the side bar (above the energy panel, achievement panel, etc. */
  
 h1 {
-color: #E2EFD2 !important;
+color: #EFE9E7 !important;
 font-size: 64px;
 text-align: center !important;}
 
 h2 {
-color: #E2EFD2 !important;
+color: #EFE9E7 !important;
 font-size: 24px;}
 
 h3 {
-color: #E2EFD2 !important;
+color: #EFE9E7 !important;
 font-size: 18px;}
  
 /* LINKS */
  
 a:link,
 a:visited {
-color: #CEE4B4 !important;
+color: #D6C7C2 !important;
 background: none !important; }
    
 a:hover {
-color: #648D10 !important; }
+color: #C6B0A9 !important; }
  
 /* MAIN PANEL - The panel in front of your background image. */
 
 .container.main {
-background: rgba(54, 75, 27, 1) ;
+background: linear-gradient(145deg,rgba(42, 58, 10, 0.77) 0%, rgba(101, 140, 24, 0.77) 50%, rgba(98, 74, 65, 0.76) 100%); ;
 border: #000000;
 box-shadow: none;
 border-radius: 8px;
@@ -112,25 +112,31 @@ background: none; }
  
 .topbar {
 background: #2A3A0A !important;
-color: #E2EFD2 !important;
+color: #EFE9E7 !important;
 border: none !important;
-border-radius: 8px !important;  }
+border-radius: 8px !important;
+text-shadow: 1px 1px 2px #FEFFFF;
+}
 
 .badge {
 background: #324914 !important;
-color: #E2EFD2 !important; }
+color: #EFE9E7 !important; }
  
 .navbar {
 background: #2A3A0A !important;
-color: #E2EFD2 !important;
+color: #EFE9E7 !important;
 border: none !important;
-border-radius: 8px !important; }
+border-radius: 8px !important;
+text-shadow: 1px 1px 2px #FEFFFF;
+}
 
 .navbar li a:hover {
 background: #324914 !important;
-color: #E2EFD2 !important; 
+color: #EFE9E7 !important; 
 border: none !important;
-border-radius: 8px !important; }
+border-radius: 8px !important; 
+text-shadow: 1px 1px 6px #FEFFFF;
+}
 
 /* Mobile nabvar - (keep it clean)
 toggle is the button that opens the navbar
@@ -150,8 +156,8 @@ border-top: none !important; }
 /* Bookmark Bar - link path + credits place */
 
 .breadcrumb {
-background: #558B89 !important;
-color: #E2EFD2 !important;
+background: #3E6564 !important;
+color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important;} 
 .breadcrumb .active {
@@ -165,20 +171,20 @@ color: #000000; }
 and danger the same color for best results */
  
 .alert {
-background: #rgba(61, 46, 41, 0.6) !important;
-color: #E2EFD2 !important;
+background: rgba(63, 87, 15, 0.6) !important;
+color: #EFE9E7 !important;
 border: none !important;
 border-radius: 6px !important;
 text-align: center !important;  }
 .alert-warning {
 background: #HEX !important;
-color: #E2EFD2 !important;}
+color: #EFE9E7 !important;}
 .alert-danger {
 background: #HEX !important;
-color: #E2EFD2 !important;}
+color: #EFE9E7 !important;}
 .alert-success {
 background: #HEX !important;
-color: #E2EFD2 !important;}
+color: #EFE9E7 !important;}
 
 
 /* CURSOR
@@ -216,23 +222,23 @@ div#commentBox {
 background: #624A41 !important;
 border: none !important;
 border-radius: 12px !important;
-color: #E2EFD2 !important;}
+color: #EFE9E7 !important;}
 	
 .comment {     
 background: #HEX !important;
 border: none !important;
 border-bottom: none !important;
 border-radius: 0px !important;
-color: #E2EFD2 !important;
+color: #EFE9E7 !important;
 text-align: center !important;}
 .text-muted { 
-color: #E2EFD2 !important; }
+color: #EFE9E7 !important; }
 
 input.bad {
 background: #HEX !important;
-color: #E2EFD2 !important;}
+color: #EFE9E7 !important;}
 input.bad a {
-color: #E2EFD2 !important; }
+color: #EFE9E7 !important; }
 
 table#player.table hr {
 display: none !important; }
@@ -245,7 +251,7 @@ For gifs, use background-image */
 
 .panel {
 background: rgba(42, 58, 10, 0.2) !important;
-color: #E2EFD2 !important;
+color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important;
 box-shadow: none !important;  }
@@ -260,27 +266,27 @@ Bars will also inherit the border-radius value from this one. */
 background: #HEX !important; 
 background-image: url("https://www.transparenttextures.com");
 border-radius: 6px !important;
-color: #E2EFD2 !important;}
+color: #EFE9E7 !important;}
 
 
 /* ENERGY */ .progress-bar-warning { 
 background: #HEX !important;
-color: #E2EFD2 !important;}
+color: #EFE9E7 !important;}
 /* HUNGER */ .progress-bar-danger { 
 background: #HEX !important;
-color: #E2EFD2 !important;}
+color: #EFE9E7 !important;}
 /* EXP + ACHIEVEMENTS */ .progress-bar-success { 
 background: #HEX !important;
-color: #E2EFD2 !important;}
+color: #EFE9E7 !important;}
 
 /* This is the text that reads Energy: X% */
 .progress div {
-color: #E2EFD2 !important; }
+color: #EFE9E7 !important; }
 
 /* Background behind the bars (empty bars color) */
 .progress {
 background:  #HEX;
-color: #E2EFD2 !important;
+color: #EFE9E7 !important;
 border-radius: 6px !important;  }
  
 /* CHAT 
@@ -295,40 +301,40 @@ s-chat-message_timestamp - the text that says how recently a message was posted 
 	color: #000000 !important;
     border: none !important; }
 .s-chat-message:nth-child(odd) {
-background-color: #E2EFD2 !important;
+background-color: #EFE9E7 !important;
 color: #000000 !important; }
 .s-chat-message__pinned {
     background: #HEX !important;
-    color: #E2EFD2 !important;
+    color: #EFE9E7 !important;
     border: none !important; }
 .s-chat-message_timestamp {
-    color: #E2EFD2 !important; }
+    color: #EFE9E7 !important; }
 
 	#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
-		background-color: #E2EFD2 !important;
+		background-color: #EFE9E7 !important;
 		border-left: 6px solid #HEX !important;
-		color: #E2EFD2 !important;
+		color: #EFE9E7 !important;
 		border-top-right-radius: 5px !important;
 		border-bottom-right-radius: 5px !important;
 	}
 .s-chat-message.s-chat-message_mention a, .s-chat-message.s-chat-message_mention a:visited {
-color: #E2EFD2 !important; }
+color: #EFE9E7 !important; }
    
 div#chatMessageContainer {
     border: none !important; }
 button#label_currentChannel {
     background: #HEX !important;
-    color: #E2EFD2 !important;
+    color: #EFE9E7 !important;
 border: none !important;
 border-radius: 5px !important; }
 
 div#lblCharacterCounter {
-color: #E2EFD2 !important; }
+color: #EFE9E7 !important; }
 
 .s-chat-sidebar #fraChatChannelMenu,
 button.channelSwitcher, button.channelSwitcher.active {
     background: #HEX !important;
-    color: #E2EFD2 !important;
+    color: #EFE9E7 !important;
 border: none !important;
 border-radius: 5px !important;
 box-shadow: none !important; }
@@ -362,13 +368,13 @@ view breeding requests, view user log, and view attack history buttons */
  
 .feature {
 background: #HEX) !important;
-color: #E2EFD2 !important;
+color: #EFE9E7 !important;
 border: 3px dashed #HEX !important;
 border-radius: 8px !important;  }
 
 div.left {
 background: #HEX !important;
-color: #E2EFD2 !important;
+color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important; }
 
@@ -407,7 +413,7 @@ edit details, etc. */
 
 .top, .bottom, th {
 background: #HEX !important;
-color: #E2EFD2 !important;
+color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important; }
 
@@ -416,9 +422,9 @@ border-radius: 8px !important; }
 .inner-table .right - the boxes next to the king's info, that displays the actual info. */
  
 .table .left {
-background: #HEX;
+background: #324914;
 border-radius: 2px !important;
-color: #E2EFD2 !important; }
+color: #EFE9E7 !important; }
 
 .inner-table .left {
 background: #HEX !important;
@@ -427,7 +433,7 @@ border-radius: 8px !important;  }
 .inner-table .right {
 background: #HEX !important;
 border-radius: 8px !important; 
-color: #E2EFD2 !important; } 
+color: #EFE9E7 !important; } 
 
 .right_odd {
 background: none !important; }
@@ -457,10 +463,10 @@ textarea, select, button.button, a.btn.btn-default.button {background: white !im
  
 input, textarea, select, button.button,
 a.btn.btn-default.button {
-background: #HEX !important;
-border: none !important;
+background: #2A3A0A !important;
+border: solid #EFE9E7 !important;
 border-radius: 4px !important;
-color: #E2EFD2 !important;
+color: #EFE9E7 !important;
 text-shadow: none !important; }
  
 /* CAVE NAMES - changes the color of of where cave names are displayed */
@@ -468,7 +474,7 @@ text-shadow: none !important; }
 .cave-grid,
 .mound-grid {
 background: #HEX !important;
-color: #E2EFD2 !important;
+color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important; }
 
@@ -578,7 +584,7 @@ border-bottom: none !important; }
 .cave-grid:hover,
 .mound-grid:hover {
   background: linear-gradient(180deg, rgba(25, 25, 25, 0.1) 0%, rgba(25, 25, 25, 0.1) 100%) !important;
-  border-color: #E2EFD2 !important;
+  border-color: #EFE9E7 !important;
 */
 
 /* BOXES
@@ -638,6 +644,12 @@ Codes may be edited, used in commissions or for personal use
 Please do not remove credit
 */
 
+/* Messing with social media here, delete if bugged */
+
+img[src*="https://static.lioden.com/images/iconInsta.png"] {
+content: url('https://imgur.com/fK7dq2B.png') !important;}
+
+
 /* messing with dynastylist here, delete if something goes wrong 735 */
 .dynastylist {
 width: 170.5px;
@@ -659,7 +671,7 @@ margin: auto;
 	img[src$="ancestorsfem.png"] {
 		content: url('https://static.lioden.com/images/items/Food/mudfish.png')!important;
 		width: 240px;
-	height: 90px;
+	
 	border: none !important;
 	border-radius: 8px !important;
 	}
@@ -668,7 +680,7 @@ margin: auto;
 	img[src$="den_achievements.png"] {
 		content: url('https://static.lioden.com/images/items/Food/mudfish.png')!important;
 		width: 240px;
-	height: 90px;
+	
 	border: none !important;
 	border-radius: 8px !important;
 	
@@ -678,16 +690,16 @@ margin: auto;
 	img[src$="den_showcase.png"] {
 		content: url('https://static.lioden.com/images/items/Food/mudfish.png')!important;
 		width: 240px;
-	height: 90px;
+	
 	border: none !important;
 	border-radius: 8px !important;
 	}
 	
 	/* beetle book */
 	img[src$="den_beetlebook.png"] {
-	content: url('link')!important;
+	content: url('https://static.lioden.com/images/items/Food/mudfish.png')!important;
 	width: 240px;
-	height: 90px;
+	
 	border: none !important;
 	border-radius: 8px !important;
 	}
