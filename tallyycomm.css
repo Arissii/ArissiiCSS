@@ -94,7 +94,7 @@ color: #C6B0A9 !important; }
 /* MAIN PANEL - The panel in front of your background image. */
 
 .container.main {
-background: linear-gradient(145deg,rgba(42, 58, 10, 0.77) 0%, rgba(101, 140, 24, 0.77) 50%, rgba(98, 74, 65, 0.76) 100%); ;
+background: radial-gradient(circle,rgba(101, 140, 24, 1) 0%, rgba(42, 58, 10, 1) 33%, rgba(61, 46, 41, 1) 66%, rgba(98, 74, 65, 1) 100%);
 border: #000000;
 box-shadow: none;
 border-radius: 8px;
@@ -487,15 +487,15 @@ you can copy and paste for more caves or mounds than what's provided */
 /* If you want each of your caves to have different pictures, use these, otherwise,
 delete, make sure to fill in the 'CAVEID' section */
 
-a[href$="https://www.lioden.com/cave.php?id=464845"]>div.cave-grid>img {
+a[href$="464845"]>div.cave-grid>img {
 content: url('https://static.lioden.com/images/items/Food/twigsnakecarcass.png')!important;
 width: 258px !important;
 height: auto !important; }
-a[href$="https://www.lioden.com/cave.php?id=559690"]>div.cave-grid>img {
+a[href$="https://www.lioden.com/cave.php?id=559690.png"]>div.cave-grid>img {
 content: url('https://static.lioden.com/images/items/Food/tigerfish.png')!important; 
 width: 258px !important;
 height: auto !important; }
-a[href$="https://www.lioden.com/cave.php?id=476507"]>div.cave-grid>img {
+a[href$="https://www.lioden.com/cave.php?id=476507.png"]>div.cave-grid>img {
 content: url('https://static.lioden.com/images/items/Other/LongfinEel.png')!important;
 width: 258px !important;
 height: auto !important; }
