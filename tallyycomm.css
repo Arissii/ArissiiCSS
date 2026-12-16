@@ -286,9 +286,9 @@ color: #EFE9E7 !important; }
 
 /* Background behind the bars (empty bars color) */
 .progress {
-background:  #HEX;
+background: rgba(63, 87, 15, 0.0);
 color: #EFE9E7 !important;
-border-radius: 6.1px !important;  }
+border-radius: 6px !important;  }
  
 /* CHAT 
 i had to change this due to issues.
@@ -432,7 +432,7 @@ background: #HEX !important;
 border-radius: 8px !important;  }
 
 .inner-table .right {
-background: #HEX !important;
+background: rgba(63, 87, 15, 0.4) !important;
 border-radius: 8px !important; 
 color: #EFE9E7 !important; } 
 
@@ -474,7 +474,7 @@ text-shadow: none !important; }
  
 .cave-grid,
 .mound-grid {
-background: linear-gradient(0deg,rgba(101, 140, 24, 0.75) 0%, rgba(42, 58, 10, 0.75) 100%) !important;
+background: linear-gradient(0deg,rgba(101, 140, 24, 0.5) 0%, rgba(42, 58, 10, 0.5) 100%) !important;
 color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important; }
