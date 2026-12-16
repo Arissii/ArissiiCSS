@@ -263,20 +263,20 @@ to the colors you put here.
 Bars will also inherit the border-radius value from this one. */
 
 .progress-bar {
-background: #HEX !important; 
-background-image: url("https://www.transparenttextures.com");
+background: #624A41 !important; 
+/*background-image: url("https://www.transparenttextures.com"); */
 border-radius: 6px !important;
 color: #EFE9E7 !important;}
 
 
 /* ENERGY */ .progress-bar-warning { 
-background: #HEX !important;
+background: #3D2E29 !important;
 color: #EFE9E7 !important;}
 /* HUNGER */ .progress-bar-danger { 
 background: #HEX !important;
 color: #EFE9E7 !important;}
 /* EXP + ACHIEVEMENTS */ .progress-bar-success { 
-background: #HEX !important;
+background: #3D2E29 !important;
 color: #EFE9E7 !important;}
 
 /* This is the text that reads Energy: X% */
@@ -612,7 +612,7 @@ border-radius: 8px !important;
 padding: 5px;
 float: left;
 height: 75px;
-width: 100%;
+width: 45%;
 overflow: hidden;
 margin-bottom: 10px;
 transition: 1s }   
@@ -629,7 +629,7 @@ border-radius: 8px !important;
 padding: 5px;
 float: right;
 height: 75px;
-width: 30%;
+width: 45%;
 overflow: hidden;
 margin-bottom: 10px;
 transition: 1s }   
