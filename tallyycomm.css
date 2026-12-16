@@ -112,7 +112,6 @@ background: #2A3A0A !important;
 color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important;
-text-shadow: 0px 0px 2px #FEFFFF;
 }
 
 .badge {
@@ -124,7 +123,6 @@ background: #2A3A0A !important;
 color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important;
-text-shadow: 0px 0px 2px #FEFFFF;
 }
 
 .navbar li a:hover {
@@ -247,7 +245,7 @@ margin-top: 10px !important; }
 For gifs, use background-image */
 
 .panel {
-background: rgba(42, 58, 10, 0.2) !important;
+background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%) !important;
 color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important;
@@ -364,13 +362,13 @@ div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
 view breeding requests, view user log, and view attack history buttons */
  
 .feature {
-background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%);
+background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%) !important;
 color: #EFE9E7 !important;
-border: 3px dashed #5D4137 !important;
+border: none !important;
 border-radius: 8px !important;  }
 
 div.left {
-background: #2E1D18 !important;
+background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%) !important;
 color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important; }
