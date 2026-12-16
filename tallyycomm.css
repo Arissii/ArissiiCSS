@@ -115,7 +115,7 @@ background: #2A3A0A !important;
 color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important;
-text-shadow: 1px 1px 2px #FEFFFF;
+text-shadow: 0px 0px 2px #FEFFFF;
 }
 
 .badge {
@@ -127,7 +127,7 @@ background: #2A3A0A !important;
 color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important;
-text-shadow: 1px 1px 2px #FEFFFF;
+text-shadow: 0px 0px 2px #FEFFFF;
 }
 
 .navbar li a:hover {
@@ -135,7 +135,7 @@ background: #324914 !important;
 color: #EFE9E7 !important; 
 border: none !important;
 border-radius: 8px !important; 
-text-shadow: 1px 1px 6px #FEFFFF;
+text-shadow: 0px 0px 6px #FEFFFF;
 }
 
 /* Mobile nabvar - (keep it clean)
