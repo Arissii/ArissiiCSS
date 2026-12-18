@@ -716,7 +716,7 @@ content: url("link") !important;}
  
 .breadcrumb::after {
 content: "by Arissi (#522711)";
-color: #000000;
+color: #FEFFFF;
 position: absolute;
 right: 15%;
 z-index: 100; }
