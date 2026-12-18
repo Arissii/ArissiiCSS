@@ -214,7 +214,7 @@ For flippy floppy colors, where one is a little darker than the other, ONLY FILL
 .input.bad a is the color of the X inside of it */
 
 div#commentBox {
-background: #4E2F24 !important;
+background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%) !important;
 border: none !important;
 border-radius: 12px !important;
 color: #EFE9E7 !important;}
