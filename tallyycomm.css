@@ -515,7 +515,8 @@ div.mound-grid>img[src$="beetleunsorted.png"] {
 content:url('https://static.lioden.com/images/dynamic/backgrounds/rainyswamp.png') !important;
 background-size: cover;
 width: 130px;
-height: 80x;
+height: 101x;
+padding: 0px;
 border: none !important;
 border-radius: 8px !important;} 
 /* this changes ALL beetle mounds to be the same image */
@@ -524,6 +525,7 @@ content:url('https://static.lioden.com/images/items/Food/heraldsnakecarcass.png'
 background-size: cover;
 width: 130px;
 height: 80x;
+padding: 0px;
 border: none !important;
 border-radius: 8px !important;} 
 
