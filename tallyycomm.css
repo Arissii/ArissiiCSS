@@ -512,7 +512,7 @@ content: url('https://static.lioden.com/images/dynamic/backgrounds/microburstflo
 /* This changes unsorted beetle icon */
 
 div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('https://static.lioden.com/images/items/Food/africanshcatfish.png') !important;
+content:url('https://static.lioden.com/images/dynamic/backgrounds/rainyswamp.png') !important;
 background-size: cover;
 width: 130px;
 height: 92x;
