@@ -151,7 +151,7 @@ border-top: none !important; }
 /* Bookmark Bar - link path + credits place */
 
 .breadcrumb {
-background: linear-gradient(180deg,rgba(99, 62, 48, 1) 0%, rgba(55, 74, 16, 1) 100%) !important;
+background: linear-gradient(169deg,rgba(43, 19, 13, 1) 0%, rgba(74, 39, 33, 1) 100%) !important;
 color: #D6C7C2 !important;
 border: none !important;
 border-radius: 8px !important;} 
@@ -292,11 +292,11 @@ i had to change this due to issues.
 s-chat-message_timestamp - the text that says how recently a message was posted */
  
 .s-chat-message:nth-child(even) {
-    background: linear-gradient(180deg,rgba(99, 62, 48, 0.7) 0%, rgba(55, 74, 16, 0.7) 100%) !important;
+    background: linear-gradient(160deg,rgba(43, 19, 13, 0.7) 0%, rgba(74, 39, 33, 0.7) 100%) !important;
 	color: #EFE9E7 !important;
     border: none !important; }
 .s-chat-message:nth-child(odd) {
-background: linear-gradient(180deg,rgba(82, 47, 34, 0.7) 0%, rgba(49, 66, 14, 0.7) 100%) !important;
+background: linear-gradient(0deg,rgba(43, 19, 13, 0.7) 0%, rgba(74, 39, 33, 0.7) 100%) !important;
 color: #EFE9E7 !important; }
 .s-chat-message__pinned {
     background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%) !important;
@@ -306,7 +306,7 @@ color: #EFE9E7 !important; }
     color: #EFE9E7 !important; }
 
 	#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
-		background-color: #EFE9E7 !important;
+		background-color: #2B130D !important;
 		border-left: 6px solid #HEX !important;
 		color: #EFE9E7 !important;
 		border-top-right-radius: 5px !important;
@@ -608,7 +608,7 @@ height: 250px; }
    
 .Box1 {
 float: left;
-background: linear-gradient(180deg,rgba(99, 62, 48, 1) 0%, rgba(55, 74, 16, 1) 100%) !important;
+background: linear-gradient(169deg,rgba(43, 19, 13, 1) 0%, rgba(74, 39, 33, 1) 100%) !important;
 color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important;
@@ -625,7 +625,7 @@ height: 250px; }
    
 .Box2 {
 float: right;
-background: linear-gradient(180deg,rgba(99, 62, 48, 1) 0%, rgba(55, 74, 16, 1) 100%) !important;
+background: linear-gradient(169deg,rgba(43, 19, 13, 1) 0%, rgba(74, 39, 33, 1) 100%) !important;
 color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important;
