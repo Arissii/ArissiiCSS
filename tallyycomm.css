@@ -94,7 +94,7 @@ color: #C6B0A9 !important; }
 /* MAIN PANEL - The panel in front of your background image. */
 
 .container.main {
-background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(50, 73, 20, 0.75) 100%);
+background: radial-gradient(circle,rgba(30, 43, 5, 0.6) 0%, rgba(50, 73, 20, 0.6) 100%);
 border: #000000;
 box-shadow: none;
 border-radius: 8px;
