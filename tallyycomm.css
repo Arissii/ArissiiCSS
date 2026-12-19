@@ -214,7 +214,7 @@ For flippy floppy colors, where one is a little darker than the other, ONLY FILL
 .input.bad a is the color of the X inside of it */
 
 div#commentBox {
-background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%) !important;
+background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(68, 53, 43, 0.75) 100%) !important;
 border: none !important;
 border-radius: 12px !important;
 color: #EFE9E7 !important;}
@@ -245,7 +245,7 @@ margin-top: 10px !important; }
 For gifs, use background-image */
 
 .panel {
-background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%) !important;
+background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(68, 53, 43, 0.75) 100%) !important;
 color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important;
@@ -299,7 +299,7 @@ s-chat-message_timestamp - the text that says how recently a message was posted 
 background: linear-gradient(160deg,rgba(68, 53, 43, 0.8) 0%, rgba(100, 77, 58, 0.8) 100%) !important;
 color: #EFE9E7 !important; }
 .s-chat-message__pinned {
-    background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%) !important;
+    background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(68, 53, 43, 0.75) 100%) !important;
     color: #EFE9E7 !important;
     border: none !important; }
 .s-chat-message_timestamp {
@@ -318,7 +318,7 @@ color: #EFE9E7 !important; }
 div#chatMessageContainer {
     border: none !important; }
 button#label_currentChannel {
-    background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%) !important;
+    background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(68, 53, 43, 0.75) 100%) !important;
     color: #EFE9E7 !important;
 border: none !important;
 border-radius: 2px !important; }
@@ -328,7 +328,7 @@ color: #EFE9E7 !important; }
 
 .s-chat-sidebar #fraChatChannelMenu,
 button.channelSwitcher, button.channelSwitcher.active {
-    background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%) !important;
+    background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(68, 53, 43, 0.75) 100%) !important;
     color: #EFE9E7 !important;
 border: none !important;
 border-radius: 5px !important;
@@ -362,13 +362,13 @@ div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
 view breeding requests, view user log, and view attack history buttons */
  
 .feature {
-background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%) !important;
+background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(68, 53, 43, 0.75) 100%) !important;
 color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important;  }
 
 div.left {
-background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%) !important;
+background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(68, 53, 43, 0.75) 100%) !important;
 color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important; }
