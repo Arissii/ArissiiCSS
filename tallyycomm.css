@@ -499,17 +499,14 @@ height: auto !important; }
 
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
 content: url('https://static.lioden.com/images/dynamic/backgrounds/microburstflood.png')!important;
-	height: 60px;
  }
 
 div.cave-grid>img[src$="nestingbanner.png"] {
 	content: url('https://static.lioden.com/images/dynamic/backgrounds/microburstflood.png')!important; 
-	height: 60px;
 }
 
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
 content: url('https://static.lioden.com/images/dynamic/backgrounds/microburstflood.png')!important;
-	height: 60px;
  }
 
 /* This changes unsorted beetle icon */
@@ -561,7 +558,7 @@ font-weight: bold;
 font-size: 14px; }
 
 img[src*="cave/default"] {
-content: url('https://static.lioden.com/images/dynamic/backgrounds/microburstflood.png') !important;}
+content: url('https://static.lioden.com/images/items/Food/africanshcatfish.png') !important;}
 table#pride.table, table#pride.table a, table#pride.table a:visited {
 color: #000000 !important; }
 
