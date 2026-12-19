@@ -151,7 +151,7 @@ border-top: none !important; }
 /* Bookmark Bar - link path + credits place */
 
 .breadcrumb {
-background: #4E2F24 !important;
+background: linear-gradient(180deg,rgba(99, 62, 48, 1) 0%, rgba(55, 74, 16, 1) 100%) !important;
 color: #D6C7C2 !important;
 border: none !important;
 border-radius: 8px !important;} 
@@ -292,14 +292,14 @@ i had to change this due to issues.
 s-chat-message_timestamp - the text that says how recently a message was posted */
  
 .s-chat-message:nth-child(even) {
-    background: #HEX !important;
-	color: #000000 !important;
+    background: linear-gradient(180deg,rgba(99, 62, 48, 0.7) 0%, rgba(55, 74, 16, 0.7) 100%) !important;
+	color: #EFE9E7 !important;
     border: none !important; }
 .s-chat-message:nth-child(odd) {
-background-color: #EFE9E7 !important;
-color: #000000 !important; }
+background-color: linear-gradient(180deg,rgba(82, 47, 34, 0.7) 0%, rgba(49, 66, 14, 0.7) 100%) !important;
+color: #EFE9E7 !important; }
 .s-chat-message__pinned {
-    background: #HEX !important;
+    background: linear-gradient(180deg,rgba(82, 47, 34, 1) 0%, rgba(49, 66, 14, 1) 100%) !important;
     color: #EFE9E7 !important;
     border: none !important; }
 .s-chat-message_timestamp {
@@ -318,7 +318,7 @@ color: #EFE9E7 !important; }
 div#chatMessageContainer {
     border: none !important; }
 button#label_currentChannel {
-    background: #HEX !important;
+    background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%) !important;
     color: #EFE9E7 !important;
 border: none !important;
 border-radius: 5px !important; }
@@ -328,7 +328,7 @@ color: #EFE9E7 !important; }
 
 .s-chat-sidebar #fraChatChannelMenu,
 button.channelSwitcher, button.channelSwitcher.active {
-    background: #HEX !important;
+    background: radial-gradient(circle,rgba(30, 43, 5, 0.81) 0%, rgba(31, 15, 2, 0.75) 100%) !important;
     color: #EFE9E7 !important;
 border: none !important;
 border-radius: 5px !important;
@@ -605,7 +605,7 @@ height: 250px; }
    
 .Box1 {
 float: left;
-background: #4E2F24 !important;
+background: linear-gradient(180deg,rgba(99, 62, 48, 1) 0%, rgba(55, 74, 16, 1) 100%) !important;
 color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important;
@@ -622,7 +622,7 @@ height: 250px; }
    
 .Box2 {
 float: right;
-background: #4E2F24 !important;
+background: linear-gradient(180deg,rgba(99, 62, 48, 1) 0%, rgba(55, 74, 16, 1) 100%) !important;
 color: #EFE9E7 !important;
 border: none !important;
 border-radius: 8px !important;
