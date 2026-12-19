@@ -482,11 +482,11 @@ you can copy and paste for more caves or mounds than what's provided */
 /* If you want each of your caves to have different pictures, use these, otherwise,
 delete, make sure to fill in the 'CAVEID' section */
 
-a[href$="464845"]>div.cave-grid>img {
+a[href$="354452"]>div.cave-grid>img {
 content: url('https://static.lioden.com/images/items/Food/twigsnakecarcass.png')!important;
 width: 120px !important;
 height: auto !important; }
-a[href$="559690"]>div.cave-grid>img {
+a[href$="518412"]>div.cave-grid>img {
 content: url('https://static.lioden.com/images/items/Food/tigerfish.png')!important; 
 width: 120px !important;
 height: auto !important; }
