@@ -48,30 +48,18 @@ background: url('https://imgur.com/1kMmDTe.png') center center fixed;
 background-size: cover;
 color: #E9F0E5; } }
 
-
-/* GOLD BEETLE */
-img[src$="gold.png"] {
-    content:url('link.png')!important;
-    width:20px!important; }
- 
-/* SILVER BEETLE */
-img[src$="silver.png"] {
-    content:url('link.png')!important;
-    width:20px!important; }
-
-
 /* SCROLL BOX */
  
 ::-webkit-scrollbar {
 width: 7px;
 height: 7px; }
 ::-webkit-scrollbar-track {
-background: #HEX;}
+background: #FEFFFF;}
 ::-webkit-scrollbar-thumb {
-background: #HEX; } 
+background: #000000; } 
 /* first number is thumb, second is track, firefox only */
 :root {
-scrollbar-color: #E9F0E5 #000000 !important;
+scrollbar-color: #111E16 #3F723E !important;
 scrollbar-width: auto;}
  
 /* HEADERS -
@@ -96,16 +84,17 @@ font-size: 18px;}
  
 a:link,
 a:visited {
-color: #E9F0E5 !important;
+color: #D5E1CC !important;
 background: none !important; }
    
 a:hover {
-color: #E9F0E5 !important; }
+color: #B5CAA5 !important;
+text-shadow: 0 0 0.2em white; }
  
 /* MAIN PANEL - The panel in front of your background image. */
 
 .container.main {
-background: #4B6D36;
+background: radial-gradient(circle,rgba(75, 109, 54, 0.2) 0%, rgba(17, 30, 22, 0.2) 100%);
 border: #000000;
 box-shadow: none;
 border-radius: 8px; }
@@ -144,8 +133,8 @@ background: #204632 !important;
 color: #E9F0E5 !important; 
 border: none !important;
 border-radius: 8px !important; 
-box-shadow:
-  -0em 0 0.5em #FEFFFF; }
+box-shadow: -0em 0 0.5em #B5CAA5;
+text-shadow: 0 0 0.2em #B5CAA5; }
 
 /* Mobile nabvar - (keep it clean)
 toggle is the button that opens the navbar
@@ -165,7 +154,7 @@ border-top: none !important; }
 /* Bookmark Bar - link path + credits place */
 
 .breadcrumb {
-background: #HEX !important;
+background: #111E16 !important;
 color: #E9F0E5 !important;
 border: none !important;
 border-radius: 8px !important;} 
@@ -180,7 +169,7 @@ color: #E9F0E5; }
 and danger the same color for best results */
  
 .alert {
-background: #HEX !important;
+background: #3F723E !important;
 color: #E9F0E5 !important;
 border: none !important;
 border-radius: 6px !important;
@@ -199,7 +188,7 @@ color: #E9F0E5 !important;}
 /* CURSOR
 */
     {
-  cursor: url('https://cdn.cursors-4u.net link') 0 0, auto !important;
+  cursor: url('https://cdn.cursors-4u.net/previews/princess-mononoke-kodama-1e7c4862-32.webp') 32 32, auto !important;
 }
 
 /*COMMENT BOX 
@@ -211,8 +200,8 @@ For flippy floppy colors, where one is a little darker than the other, ONLY FILL
 .input.bad a is the color of the X inside of it */
 
 div#commentBox {
-background: #HEX !important;
-border: none !important;
+background: radial-gradient(circle,rgba(58, 92, 38, 1) 0%, rgba(24, 64, 34, 1) 50%, rgba(33, 51, 47, 1) 100%) !important;
+border: dotted #3A5C26 !important;
 border-radius: 12px !important;
 color: #E9F0E5 !important;}
 	
@@ -227,10 +216,10 @@ text-align: center !important;}
 color: #E9F0E5 !important; }
 
 input.bad {
-background: #HEX !important;
+background: # #3A5C26 !important;
 color: #E9F0E5 !important;}
 input.bad a {
-color: #E9F0E5 !important; }
+color: #21332F !important; }
 
 table#player.table hr {
 display: none !important; }
@@ -242,9 +231,9 @@ margin-top: 10px !important; }
 For gifs, use background-image */
 
 .panel {
-background: url("link") !important;
+background: radial-gradient(circle,rgba(58, 92, 38, 0.7) 0%, rgba(24, 64, 34, 0.7) 50%, rgba(33, 51, 47, 0.7) 100%) !important;
 color: #E9F0E5 !important;
-border: none !important;
+border: dotted #3A5C26 !important;
 border-radius: 8px !important;
 box-shadow: none !important;
 box-shadow:
@@ -257,20 +246,20 @@ to the colors you put here.
 Bars will also inherit the border-radius value from this one. */
 
 .progress-bar {
-background: #HEX !important; 
+background: #4B6D36 !important; 
 background-image: url("https://www.transparenttextures.com");
 border-radius: 6px !important;
 color: #E9F0E5 !important;}
 
 
 /* ENERGY */ .progress-bar-warning { 
-background: #HEX !important;
+background: #224B36 !important;
 color: #E9F0E5 !important;}
 /* HUNGER */ .progress-bar-danger { 
-background: #HEX !important;
+background: #4B6D36 !important;
 color: #E9F0E5 !important;}
 /* EXP + ACHIEVEMENTS */ .progress-bar-success { 
-background: #HEX !important;
+background: #224B36 !important;
 color: #E9F0E5 !important;}
 
 /* This is the text that reads Energy: X% */
@@ -279,7 +268,7 @@ color: #E9F0E5 !important; }
 
 /* Background behind the bars (empty bars color) */
 .progress {
-background:  #HEX;
+background:  #111E16;
 color: #E9F0E5 !important;
 border-radius: 6px !important;  }
  
@@ -361,13 +350,13 @@ div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
 view breeding requests, view user log, and view attack history buttons */
  
 .feature {
-background: #HEX) !important;
+background: radial-gradient(circle,rgba(58, 92, 38, 1) 0%, rgba(33, 51, 47, 1) 100%) !important;
 color: #E9F0E5 !important;
-border: 3px dashed #HEX !important;
+border: 3px dashed #21332F !important;
 border-radius: 8px !important;  }
 
 div.left {
-background: #HEX !important;
+background: radial-gradient(circle,rgba(58, 92, 38, 1) 0%, rgba(33, 51, 47, 1) 100%) !important;
 color: #E9F0E5 !important;
 border: none !important;
 border-radius: 8px !important; }
@@ -379,7 +368,7 @@ font-size: 14px !important; }
 Table - the background behind your table. */
  
 .table {
-background: #HEX;
+background: rgba(85, 101, 75, 0.3) ;
 border: solid !important;
 border-color: #E9F0E5 ;
 border-collapse: separate;
@@ -408,26 +397,26 @@ th is every other header on your den, like sparring table, reclaim left lions,
 edit details, etc. */
 
 .top, .bottom, th {
-background: #HEX !important;
+background: #224B36 !important;
 color: #E9F0E5 !important;
 border: none !important;
-border-radius: 8px !important; }
+border-radius: 4px !important; }
 
 /* table.left - edit your details panel once open
 .inner-table .left - the table that displays the names of the sections of info about your den, like your territory, your king's stats, etc. 
 .inner-table .right - the boxes next to the king's info, that displays the actual info. */
  
 .table .left {
-background: #HEX;
+background: #224B36;
 border-radius: 2px !important;
 color: #E9F0E5 !important; }
 
 .inner-table .left {
-background: #HEX !important;
+background: rgba(75, 109, 54, 0.8) !important;
 border-radius: 8px !important;  }
 
 .inner-table .right {
-background: #HEX !important;
+background: rgba(85, 101, 75, 0.8) !important;
 border-radius: 8px !important; 
 color: #E9F0E5 !important; } 
 
@@ -449,7 +438,7 @@ border-radius: 50%; }
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 display: none;}
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
-content: url('link'); }
+content: url('https://imgur.com/OrCVINk.png'); }
  
 /* TEXT BOXES & BUTTONS -
 you can separate them, just by copy and pasting names and the css code behind it
@@ -459,7 +448,7 @@ textarea, select, button.button, a.btn.btn-default.button {background: white !im
  
 input, textarea, select, button.button,
 a.btn.btn-default.button {
-background: #HEX !important;
+background: #4B6D36 !important;
 border: none !important;
 border-radius: 4px !important;
 color: #E9F0E5 !important;
@@ -469,7 +458,7 @@ text-shadow: none !important; }
  
 .cave-grid,
 .mound-grid {
-background: #HEX !important;
+background: rgba(17, 30, 22, 0.6) !important;
 color: #E9F0E5 !important;
 border: none !important;
 border-radius: 8px !important; }
@@ -490,49 +479,37 @@ height: 90px;
 border: none !important;
 border-radius: 8px !important;}
 
-/* If you want all your caves to have the same image, use this */
-
-div.cave-grid>img[src$="cavedefault.jpg"] {
-content: url('link')!important;
-width: 260px;
-height: 90px;
-border: none !important;
-border-radius: 8px !important;}
-
 /* If you want each of your caves to have different pictures, use these, otherwise,
 delete, make sure to fill in the 'CAVEID' section */
-/*
+
 a[href$="CAVEID"]>div.cave-grid>img {
-content: url('IMG LINK')!important;
-width: 258px !important;
+content: url('https://www.ghibli.jp/gallery/totoro025.jpg')!important;
+width: 260px; !important;
 height: auto !important; }
 a[href$="CAVEID"]>div.cave-grid>img {
-content: url('IMG LINK')!important; 
-width: 258px !important;
+content: url('https://www.ghibli.jp/gallery/totoro041.jpg')!important; 
+width: 260px; !important;
 height: auto !important; }
 a[href$="CAVEID"]>div.cave-grid>img {
-content: url('IMG LINK')!important;
-width: 258px !important;
+content: url('https://www.ghibli.jp/gallery/totoro019.jpg')!important;
+width: 260px; !important;
 height: auto !important; }
 
-/* This changes the image of each respective icon
-delete the width and height sections if you're using images that are 120 x 60*/
-/*
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
-content: url('IMG LINK')!important;
-width: 75px;
-height: 75px; }
+content: url('https://www.ghibli.jp/gallery/totoro042.jpg')!important;
+width: 260px;
+height: auto; }
 div.cave-grid>img[src$="nestingbanner.png"] {
-	content: url('IMG LINK')!important; }
+	content: url('https://www.ghibli.jp/gallery/totoro042.jpg')!important; }
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
-content: url('IMG LINK')!important;
-width: 75px;
-height: 75px; }
+content: url('https://www.ghibli.jp/gallery/totoro042.jpg')!important;
+width: 260px;
+height: auto; }
 
 /* This changes unsorted beetle icon */
 
 div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('link') !important;
+content:url('https://www.ghibli.jp/gallery/totoro020.jpg') !important;
 background-size: cover;
 width: 130px;
 height: 92x;
@@ -540,20 +517,12 @@ border: none !important;
 border-radius: 8px !important;} 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
-content:url('link') !important;
+content:url('https://www.ghibli.jp/gallery/totoro022.jpg') !important;
 background-size: cover;
 width: 130px;
 height: 92x;
 border: none !important;
 border-radius: 8px !important;} 
-
-/* Use this for specific mounds to be different images, just copy/paste */
-/*
-a[href$="mound.php?id=MOUNDID"] img {
-content:url('IMG LINK') !important;
-background-size: cover;
-width: 100%;
-height: auto; }
 
 /* CAVE COMPATIBILITY
 featured-lion changes the colors behind your featured lion, literally the strip of text where it says 'featured lion: NAME'
@@ -565,7 +534,7 @@ table#pride.table .xsmall just puts the lion subtext back to its regular size, s
 .xsmalls earlier when fixing FAPA. you can remove this if you want the bigger text. */
 
 .featured-lion {
-background: rgba(18, 18, 20, 0.0) !important;
+background: url('https://www.ghibli.jp/gallery/totoro042.jpg') !important;
 color: #E9F0E5 !important;
 border: none !important;
 border-radius: 8px !important;
