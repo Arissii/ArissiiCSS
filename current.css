@@ -27,11 +27,11 @@ Solid Dotted Dashed Double Groove Ridge Inset Outset Hidden None  */
 /* FONTS  */
  
 @import url('https://fonts.googleapis.com/css2?family=Boogaloo&family=DynaPuff:wght@400..700&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Oswald:wght@200..700&family=Patrick+Hand&display=swap');
-body {font-family: "Oswald", sans-serif;}
+body {font-family: "DynaPuff", system-ui;}
  
-.topbar {font-family: "Oswald", sans-serif;}
+.topbar {font-family: "DynaPuff", system-ui;}
  
-.navbar {font-family: "Oswald", sans-serif;}
+.navbar {font-family: "DynaPuff", system-ui;}
 
 /* BACKGROUNDS 
 The first one is for PC, the second is for mobile. */
