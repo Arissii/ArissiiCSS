@@ -616,13 +616,10 @@ height: 250px; }
 
 
 /* CURSOR */
-
-/* Bone Hand - https://www.cursors-4u.com/cursor/bone-hand */
 html, body {
-  cursor: url('https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp') 24 24, auto !important;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), default;
+    /* just change the cursor.ico path to your location */
 }
-/* End www.Cursors-4U.com Code */
-
 
 /* CREDIT - no touchy this part, the code will work just fine */
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
