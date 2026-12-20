@@ -612,7 +612,16 @@ transition: 1s }
 .Box2:hover {
 overflow-y: auto;
 height: 250px; }
-	
+
+
+
+/* CURSOR */
+
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp') 16 16, auto !important;
+}
+
+
 /* CREDIT - no touchy this part, the code will work just fine */
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
  
@@ -640,9 +649,3 @@ z-index: 100; }
             right: 22%;
         }
     }
-
-/* CURSOR */
-
-* {
-  cursor: url('https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp') 16 16, auto !important;
-}
