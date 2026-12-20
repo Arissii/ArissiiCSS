@@ -112,13 +112,13 @@ color: #E9F0E5 !important;
 border: none !important;
 border-radius: 8px !important;
 box-shadow:
-  -0em 0 0.5em #FEFFFF; }
+  -0em 0 0.5em #B5CAA5; }
 
 .badge {
 background: #224B36 !important;
 color: #E9F0E5 !important;
 box-shadow:
-  -0em 0 0.5em #FEFFFF; }
+  -0em 0 0.5em #B5CAA5; }
  
 .navbar {
 background: #224B36 !important;
@@ -126,7 +126,7 @@ color: #E9F0E5 !important;
 border: none !important;
 border-radius: 8px !important; 
 box-shadow:
-  -0em 0 0.5em #FEFFFF; }
+  -0em 0 0.5em #B5CAA5; }
 
 .navbar li a:hover {
 background: #204632 !important;
@@ -237,7 +237,7 @@ border: dotted #3A5C26 !important;
 border-radius: 8px !important;
 box-shadow: none !important;
 box-shadow:
-inset -0em 0 0.5em #FEFFFF; }
+inset -0em 0 0.5em #B5CAA5; }
 
 
 /*IMPRESSION / ALL PROGRESS Bars
@@ -280,22 +280,22 @@ i had to change this due to issues.
 s-chat-message_timestamp - the text that says how recently a message was posted */
  
 .s-chat-message:nth-child(even) {
-    background: #HEX !important;
+    background: #2F4422 !important;
 	color: #E9F0E5 !important;
     border: none !important; }
 .s-chat-message:nth-child(odd) {
-background-color: #E9F0E5 !important;
+background: #4B6D36 !important;
 color: #E9F0E5 !important; }
 .s-chat-message__pinned {
-    background: #HEX !important;
+    background: #111E16 !important;
     color: #E9F0E5 !important;
     border: none !important; }
 .s-chat-message_timestamp {
-    color: #E9F0E5 !important; }
+    color: #D1DFCA !important; }
 
 	#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
 		background-color: #E9F0E5 !important;
-		border-left: 6px solid #HEX !important;
+		border-left: 6px !important;
 		color: #E9F0E5 !important;
 		border-top-right-radius: 5px !important;
 		border-bottom-right-radius: 5px !important;
@@ -306,7 +306,7 @@ color: #E9F0E5 !important; }
 div#chatMessageContainer {
     border: none !important; }
 button#label_currentChannel {
-    background: #HEX !important;
+    background: #111E16 !important;
     color: #E9F0E5 !important;
 border: none !important;
 border-radius: 5px !important; }
@@ -316,7 +316,7 @@ color: #E9F0E5 !important; }
 
 .s-chat-sidebar #fraChatChannelMenu,
 button.channelSwitcher, button.channelSwitcher.active {
-    background: #HEX !important;
+    background: #111E16 !important;
     color: #E9F0E5 !important;
 border: none !important;
 border-radius: 5px !important;
@@ -324,7 +324,7 @@ box-shadow: none !important; }
 
 
 #fra_chatContainer .channelMenu .channelSwitcher:hover {
-		background: #HEX;}
+		background: #111E16;}
 html.nolayout {
 background: none !important; }
 
@@ -333,14 +333,14 @@ Keep border-top on div.emoteList.active::before as none, otherwise you'll
 have a super weird gap between the emotelist and the little triangle*/
 
 div.emoteList.active {
-  background: #HEX !important;
-  border: 1px solid #HEX !important;
+  background: #4B6D36 !important;
+  border: 1px !important;
   box-shadow: none !important;
 }
 div.emoteList.active::before {
-background: #HEX;
+background: #4B6D36;
 border-top: none !important;
-border: 1px solid #HEX !important; }
+border: 1px !important; }
 
 
 
@@ -374,7 +374,7 @@ border-color: #E9F0E5 ;
 border-collapse: separate;
 border-radius: 8px; 
 box-shadow:
-  -0em 0 0.5em #FEFFFF; }
+  -0em 0 0.5em #B5CAA5; }
 
 /* BOLD TITLE */
 }
@@ -564,144 +564,16 @@ border-bottom: none !important; }
 td.bottom a, th a {
 border-bottom: none !important; }
 
-/* Make containers hover
+/* Make containers hover */
 .dynastylist:hover,
 .feature:hover,
 .cave-grid:hover,
 .mound-grid:hover {
-  background: linear-gradient(180deg, rgba(25, 25, 25, 0.1) 0%, rgba(25, 25, 25, 0.1) 100%) !important;
-  border-color: #E9F0E5 !important;
-*/
-
-/* BOXES
-do not give the box container a background.
-box html should look like this
-one - <div class="boxcontainer"><div class="Box1">text</div></div>
-double - <div class="boxcontainer"><div class="Box3">text</div><div class="Box2">text</div></div> */
-
-.boxcontainer {
-background: none;
-height: 75px;
-padding: 0px;
-display: block;
-justify-content: center;
-transition: 1s }
-.boxcontainer:hover {
-height: 250px; }
-   
-.Box1 {
-float: left;
-background: #HEX !important;
-color: #E9F0E5 !important;
-border: none !important;
-border-radius: 8px !important;
-padding: 5px;
-float: left;
-height: 75px;
-width: 100%;
-overflow: hidden;
-margin-bottom: 15px;
-transition: 1s }   
-.Box1:hover {
-overflow-y: auto;
-height: 250px; }
-   
-.Box2 {
-float: right;
-background: url("https://imgur.com/fK7dq2B.png") !important;
-color: #E9F0E5 !important;
-border: none !important;
-border-radius: 8px !important;
-padding: 5px;
-float: right;
-height: 75px;
-width: 30%;
-overflow: hidden;
-margin-bottom: 10px;
-transition: 1s }   
-.Box2:hover {
-overflow-y: auto;
-height: 250px; }
-	
-.Box3 {
-float: right;
-background: #HEX !important;
-color: #E9F0E5 !important;
-border: ridge !important;
-border-radius: 8px !important;
-padding: 5px;
-float: right;
-height: 75px;
-width: 65%;
-overflow: hidden;
-margin-bottom: 10px;
-transition: 1s }   
-.Box3:hover {
-overflow-y: auto;
-height: 250px; }
-
-/* King Dynasty and stuff */
-/* Most of the code made by Pandora #144118 and Kat .:Red Lion of Voltron:. #94329 
-Codes may be edited, used in commissions or for personal use
-Please do not remove credit
-*/
-
-/* messing with dynastylist here, delete if something goes wrong 735 */
-.dynastylist {
-width: 170.5px;
-margin: auto;
+  background: linear-gradient(180deg, rgba(25, 25, 25, 0) 0%, rgba(25, 25, 25, 0) 100%) !important;
+ 
 
 
 
-	/* king dynasty */
-	img[src$="den_ancestors.png"] {
-		content: url('link')!important;
-		width: 240px;
-	height: 90;
-	border: none !important;
-	border-radius: 8px !important;
-	
-	}
-	
-	/* pride dynasty */
-	img[src$="ancestorsfem.png"] {
-		content: url('link')!important;
-		width: 240px;
-	height: 90px;
-	border: none !important;
-	border-radius: 8px !important;
-	}
-	
-	/* achievements */
-	img[src$="den_achievements.png"] {
-		content: url('link')!important;
-		width: 240px;
-	height: 90px;
-	border: none !important;
-	border-radius: 8px !important;
-	
-	}
-	
-	/* showcase */
-	img[src$="den_showcase.png"] {
-		content: url('link')!important;
-		width: 240px;
-	height: 90px;
-	border: none !important;
-	border-radius: 8px !important;
-	}
-	
-	/* beetle book */
-	img[src$="den_beetlebook.png"] {
-	content: url('link')!important;
-	width: 240px;
-	height: 90px;
-	border: none !important;
-	border-radius: 8px !important;
-	}
-
-}
-	
 /* CREDIT - no touchy this part, the code will work just fine */
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
  
