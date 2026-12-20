@@ -487,16 +487,16 @@ delete the width and height sections if you're using images that are 120 x 60*/
 
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
 content: url('https://i.ibb.co/xtgjLStH/IMG-9372.jpg')!important;
-width: 75px;
-height: 75px; }
+width: 260px;
+height: auto; }
 div.cave-grid>img[src$="nestingbanner.png"] {
 	content: url('https://i.ibb.co/BV2xc2J3/IMG-9373.jpg')!important; 
-width: 75px;
-height: 75px;}
+width: 260px;
+height: auto;}
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
 content: url('https://i.ibb.co/GQy8vRnR/IMG-9375.jpg')!important;
-width: 75px;
-height: 75px; }
+width: 260px;
+height: auto; }
 
 /* This changes unsorted beetle icon */
 
@@ -504,7 +504,7 @@ div.mound-grid>img[src$="beetleunsorted.png"] {
 content:url('https://i.ibb.co/V0kH772T/IMG-9519.jpg') !important;
 background-size: cover;
 width: 130px;
-height: 92x;
+height: auto;
 border: none !important;
 border-radius: 8px !important;} 
 /* this changes ALL beetle mounds to be the same image */
@@ -512,7 +512,7 @@ div.mound-grid>img[src$="beetlemound.png"] {
 content:url('https://i.ibb.co/V0kH772T/IMG-9519.jpg') !important;
 background-size: cover;
 width: 130px;
-height: 92x;
+height: auto;
 border: none !important;
 border-radius: 8px !important;} 
 
