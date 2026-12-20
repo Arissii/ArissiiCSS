@@ -617,9 +617,11 @@ height: 250px; }
 
 /* CURSOR */
 
-* {
-  cursor: url('https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp') 16 16, auto !important;
+/* Bone Hand - https://www.cursors-4u.com/cursor/bone-hand */
+html, body {
+  cursor: url('https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp') 24 24, auto !important;
 }
+/* End www.Cursors-4U.com Code */
 
 
 /* CREDIT - no touchy this part, the code will work just fine */
