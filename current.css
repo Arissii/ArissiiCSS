@@ -547,7 +547,7 @@ font-weight: bold;
 font-size: 14px; }
 
 img[src*="cave/default"] {
-content: url('https://imgur.com/fK7dq2B.png') !important;}
+content: url('link') !important;}
 table#pride.table, table#pride.table a, table#pride.table a:visited {
 color: #E9F0E5 !important; }
 
