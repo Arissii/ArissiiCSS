@@ -622,7 +622,7 @@ height: 250px; }
 }*/
 
 html, body {
-    cursor: url("https://cdn.cursors-4u.net/previews/christmas-aurora-cursor-ffb5651f6607-06837a41-preview-128.webp"), default;
+    cursor: url("https://cdn.cursors-4u.net/previews/christmas-aurora-cursor-ffb5651f6607-06837a41-preview-128.webp"), default !important;
     /* just change the cursor.ico path to your location */
 }
 
