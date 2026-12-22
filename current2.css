@@ -101,10 +101,12 @@ Plan accordingly. */
 a:link,
 a:visited {
 color: #BFBFC5  !important;
-background: none !important; }
+background: none !important;
+text-shadow: 1px 1px 2px #000000;}
    
 a:hover {
-color: #D4D4D8  !important; }
+color: #FEFFFF  !important;
+text-shadow: 1px 1px 2px #000000;}
  
 /* MAIN PANEL - The panel in front of your background image. Usually a solid color on Lioden.
 You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
@@ -133,14 +135,14 @@ and how many days a lioness has left until heat in caves
 .navbar li a:hover affects when you hover over a section of your navbar  */
  
 .topbar {
-background: #080809  !important;
+background: #252525  !important;
 color: #DFDFE2 !important;
 /* text-shadow:0.2px 0.2px 5px #fff, 0.2px 0.2px 5px #ccc; */
 border: none !important;
 border-radius: 8px !important;  }
 
 .badge {
-background: #080809  !important;
+background: #252525  !important;
 color: #DFDFE2 !important; }
  
 .navbar {
@@ -154,8 +156,7 @@ background: #1D1D20  !important;
 color: #BFBFC5  !important; 
 border: none !important;
 border-radius: 8px !important; 
-text-shadow:
-  0 0 0.5em #303437; }
+text-shadow: 1px 1px 2px #000000; }
 
 /* This is mobile collapable navbar color changes.
 toggle is the button that opens the navbar
@@ -191,7 +192,7 @@ and danger the same color for best results
 (quick notice maybe? more research)*/
  
 .alert {
-background:#61616B !important;
+background:#505050 !important;
 color: #DFDFE2 !important;
 border: 2px solid #DFDFE2 !important;
 border-radius: 12px !important;
@@ -222,7 +223,7 @@ If you want the flippy floppy colors, where one is a little darker than the othe
 */
 
 div#commentBox {
-background: #1D1D20 !important;
+background: rgba(97, 97, 107, 0.8) !important;
 border: none !important;
 border-radius: 12px !important;
 color: #DFDFE2 !important;
@@ -257,7 +258,7 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
 
 .panel {
-background: #61616B !important;
+background: #505050 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 12px !important; 
@@ -272,16 +273,17 @@ not needed to specify border-radius for all bars. */
 background: #DCDEDD !important; 
 background-image: url("https://www.transparenttextures.com/patterns/batthern.png");
 border-radius: 6px !important;
-color: #DFDFE2 !important;}
+color: #DFDFE2 !important;
+text-shadow: 1px 1px 2px #000000;}
 
 /* ENERGY */ .progress-bar-warning { 
-background: #BFBFC5 !important;
+background: #838383 !important;
 color: #1D1D20 !important;}
 /* HUNGER */ .progress-bar-danger { 
 background: #HEX !important;
 color: #1D1D20 !important;}
 /* EXP + ACHIEVEMENTS */ .progress-bar-success { 
-background: #BFBFC5 !important;
+background: #838383 !important;
 color: #1D1D20 !important;}
 
 /* This is the text that reads Energy: X% */
@@ -307,7 +309,7 @@ s-chat-message_timestamp is the text that says how recently a message was posted
 	color: #DFDFE2 !important;
     border: none !important; }
 .s-chat-message:nth-child(odd) {
-background-color: #080809 !important;
+background-color: #252525 !important;
 color: #DFDFE2 !important; }
 .s-chat-message__pinned {
     background: #1D1D20 !important;
@@ -379,7 +381,7 @@ border: none #DFDFE2 !important;
 border-radius: 8px !important;  }
 
 div.left {
-background: #61616B !important;
+background: #505050 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important; }
@@ -463,7 +465,7 @@ textarea, select, button.button, a.btn.btn-default.button {background: white !im
  
 input, textarea, select, button.button,
 a.btn.btn-default.button {
-background: #080809 !important;
+background: #252525 !important;
 border: none #DFDFE2 !important;
 border-radius: 4px !important;
 color: #DFDFE2 !important;
@@ -473,7 +475,7 @@ text-shadow: none !important; }
  
 .cave-grid,
 .mound-grid {
-background: #080809 !important;
+background: #252525 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important; }
