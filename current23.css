@@ -543,7 +543,7 @@ content: url('https://imgur.com/fOAjEH4.png');
 /* a[href$="caveid"]>div.cave-grid>img {
 content: url('https://imgur.com/7Va8Zal')!important;
 width: 258px !important;
-height: 270px !important; } */
+height: 270px !important; } *
 
 
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
