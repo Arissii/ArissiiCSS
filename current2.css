@@ -144,7 +144,7 @@ background: #080809  !important;
 color: #DFDFE2 !important; }
  
 .navbar {
-background: #080809  !important;
+background: #27272B  !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important; }
@@ -379,7 +379,7 @@ border: none #DFDFE2 !important;
 border-radius: 8px !important;  }
 
 div.left {
-background: #3A3A40 !important;
+background: #61616B !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important; }
@@ -463,7 +463,7 @@ textarea, select, button.button, a.btn.btn-default.button {background: white !im
  
 input, textarea, select, button.button,
 a.btn.btn-default.button {
-background: ##080809 !important;
+background: #080809 !important;
 border: none #DFDFE2 !important;
 border-radius: 4px !important;
 color: #DFDFE2 !important;
@@ -473,7 +473,7 @@ text-shadow: none !important; }
  
 .cave-grid,
 .mound-grid {
-background: ##080809 !important;
+background: #080809 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important; }
