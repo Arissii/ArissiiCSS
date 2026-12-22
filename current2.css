@@ -118,7 +118,7 @@ border-radius: 8px; }
 background: none; } 
 */
 .container.main {
-background: rgba(22, 25, 26, 0.5);
+background: rgba(22, 25, 26, 0.6);
 border: #000000;
 box-shadow: none;
 border-radius: 8px; }
@@ -373,13 +373,13 @@ div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
 view breeding requests, view user log, and view attack history buttons */
  
 .feature {
-background: radial-gradient(circle,rgba(48, 52, 55, 1) 0%, rgba(8, 8, 9, 1) 100%) !important;
+background: #3A3A40 !important;
 color: #DFDFE2 !important;
 border: solid #DFDFE2 !important;
 border-radius: 8px !important;  }
 
 div.left {
-background: radial-gradient(circle,rgba(48, 52, 55, 1) 0%, rgba(8, 8, 9, 1) 100%) !important;
+background: #3A3A40 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important; }
@@ -392,7 +392,7 @@ Table - the background behind your table. You can make this a solid color by rep
 rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
  
 .table {
-background: radial-gradient(circle,rgba(48, 52, 55, 1) 0%, rgba(8, 8, 9, 1) 100%);
+background: #303437;
 border: none !important;
 border-color: #DFDFE2 ;
 border-collapse: separate;
@@ -427,11 +427,11 @@ border-radius: 2px !important;
 color: #DFDFE2 !important; }
 
 .inner-table .left {
-background: rgba(39, 39, 43, 0.7) !important;
+background: #1D1D20 !important;
 border-radius: 8px !important;  }
 
 .inner-table .right {
-background: rgba(39, 39, 43, 0.7) !important;
+background: #1D1D20 !important;
 border-radius: 8px !important; 
 color: #DFDFE2 !important; } 
 
@@ -463,7 +463,7 @@ textarea, select, button.button, a.btn.btn-default.button {background: white !im
  
 input, textarea, select, button.button,
 a.btn.btn-default.button {
-background: radial-gradient(circle,rgba(48, 52, 55, 1) 0%, rgba(8, 8, 9, 1) 100%) !important;
+background: ##080809 !important;
 border: solid #DFDFE2 !important;
 border-radius: 4px !important;
 color: #DFDFE2 !important;
@@ -473,7 +473,7 @@ text-shadow: none !important; }
  
 .cave-grid,
 .mound-grid {
-background: radial-gradient(circle,rgba(48, 52, 55, 1) 0%, rgba(8, 8, 9, 1) 100%) !important;
+background: ##080809 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important; }
@@ -515,11 +515,11 @@ content: url('https://imgur.com/73gws7M.png')!important;
 width: 258px !important;
 height: 270px !important; }
 a[href$="559690"]>div.cave-grid>img {
-content: url('https://imgur.com/fOAjEH4')!important; 
+content: url('https://imgur.com/fOAjEH4.png')!important; 
 width: 258px !important;
 height: 270px !important; }
 a[href$="476507"]>div.cave-grid>img {
-content: url('https://imgur.com/NRfghbU')!important;
+content: url('https://imgur.com/NRfghbU.png')!important;
 width: 258px !important;
 height: 270px !important; }
 /* a[href$="caveid"]>div.cave-grid>img {
