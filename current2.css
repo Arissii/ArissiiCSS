@@ -191,7 +191,7 @@ and danger the same color for best results
 (quick notice maybe? more research)*/
  
 .alert {
-background:#27272B !important;
+background:#61616B !important;
 color: #DFDFE2 !important;
 border: 2px solid #DFDFE2 !important;
 border-radius: 12px !important;
@@ -257,7 +257,7 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
 
 .panel {
-background: #1D1D20 !important;
+background: #61616B !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 12px !important; 
@@ -303,11 +303,11 @@ s-chat-message_timestamp is the text that says how recently a message was posted
 */
  
 .s-chat-message:nth-child(even) {
-    background: #303437 !important;
+    background: #1D1D20 !important;
 	color: #DFDFE2 !important;
     border: none !important; }
 .s-chat-message:nth-child(odd) {
-background-color: #27272B !important;
+background-color: #080809 !important;
 color: #DFDFE2 !important; }
 .s-chat-message__pinned {
     background: #1D1D20 !important;
