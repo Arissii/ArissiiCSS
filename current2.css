@@ -512,34 +512,34 @@ delete, make sure to fill in the 'CAVEID' section */
 
 a[href$="464845"]>div.cave-grid>img {
 content: url('https://imgur.com/73gws7M.png')!important;
-width: 258px !important;
+width: 255px !important;
 height: auto !important; }
 a[href$="559690"]>div.cave-grid>img {
 content: url('https://imgur.com/fOAjEH4.png')!important; 
-width: 258px !important;
+width: 255px !important;
 height: auto !important; }
 a[href$="476507"]>div.cave-grid>img {
 content: url('https://imgur.com/NRfghbU.png')!important;
-width: 258px !important;
+width: 255px !important;
 height: auto !important; }
 a[href$="caveid"]>div.cave-grid>img {
 content: url('https://imgur.com/7Va8Zal.png')!important;
-width: 258px !important;
+width: 255px !important;
 height: auto !important; }
 
 
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
 content: url('https://imgur.com/VzQxPlu.jpg')!important;
 width: 260px;
-height: auto; }
+height: 128; }
 div.cave-grid>img[src$="nestingbanner.png"] {
 	content: url('https://imgur.com/OpJJqG5.jpg')!important; 
 width: 260px;
-height: auto;}
+height: 128;}
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
 content: url('https://imgur.com/fEGiUF3.jpg')!important;
 width: 260px;
-height: auto; }
+height: 128; }
 
 /* This changes unsorted beetle icon */
 
@@ -681,7 +681,7 @@ Please do not remove credit
 /*	* {
   cursor: url('https://cdn.cursors-4u.net/previews/christmas-aurora-cursor-ffb5651f6607-06837a41-preview-128.webp') 8 8, auto !important;
 }*/
-/*
+
 html, body {
     cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-32.webp"), default;
     cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-32.webp"), help;
@@ -689,9 +689,9 @@ html, body {
     cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-32.webp"), not-allowed;
     cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-32.webp"), crosshair;
     cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-32.webp"), default;
-    /* just change the cursor.ico path to your location */ /*
+    /* just change the cursor.ico path to your location */
 } 
-*/	
+
 /* CREDIT - no touchy this part, the code will work just fine */
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
  
