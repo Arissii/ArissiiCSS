@@ -390,7 +390,7 @@ rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
  
 .table {
 background: radial-gradient(circle,rgba(48, 52, 55, 1) 0%, rgba(8, 8, 9, 1) 100%);
-border: solid !important;
+border: none !important;
 border-color: #DFDFE2 ;
 border-collapse: separate;
 border-radius: 8px; }
