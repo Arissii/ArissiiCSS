@@ -193,7 +193,7 @@ and danger the same color for best results
 .alert {
 background:#27272B !important;
 color: #DFDFE2 !important;
-border: solid #DFDFE2 !important;
+border: 2px solid #DFDFE2 !important;
 border-radius: 12px !important;
 text-align: center !important; 
 box-shadow: inset 0em 0 1em #303437 !important; }
