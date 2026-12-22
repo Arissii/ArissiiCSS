@@ -149,13 +149,15 @@ color: #DFDFE2 !important; }
 background: #27272B  !important;
 color: #DFDFE2 !important;
 border: none !important;
-border-radius: 8px !important; }
+border-radius: 8px !important;
+box-shadow: 0em 0 0.3em #000000;}
 
 .navbar li a:hover {
 background: #1D1D20  !important;
 color: #BFBFC5  !important; 
 border: none !important;
-border-radius: 8px !important; 
+border-radius: 8px !important;
+box-shadow: 0em 0 0.3em #000000;
 text-shadow: 1px 1px 2px #000000; }
 
 /* This is mobile collapable navbar color changes.
@@ -194,10 +196,10 @@ and danger the same color for best results
 .alert {
 background:#505050 !important;
 color: #DFDFE2 !important;
-border: 2px solid #DFDFE2 !important;
+border: none #DFDFE2 !important;
 border-radius: 12px !important;
 text-align: center !important; 
-box-shadow: inset 0em 0 1em #303437 !important; }
+box-shadow: 0em 0 0.3em #000000 !important; }
 .alert-warning {
 background: #HEX !important;
 color: #DFDFE2 !important;}
@@ -358,12 +360,12 @@ Keep border-top on div.emoteList.active::before as none, otherwise you'll
 have a super weird gap between the emotelist and the little triangle*/
 
 div.emoteList.active {
-  background: #1D1D20 !important;
+  background: #505050 !important;
   border: 1px solid #DFDFE2 !important;
   box-shadow: none !important;
 }
 div.emoteList.active::before {
-background: #1D1D20
+background: #505050
 border-top: none !important;
 border: 1px solid #HEX !important; }
 
@@ -398,7 +400,8 @@ background: #000000;
 border: none !important;
 border-color: #DFDFE2 ;
 border-collapse: separate;
-border-radius: 8px; }
+border-radius: 14px;
+box-shadow: 0em 0 1em #505050; }
 
 /* BOLD TITLE */
 }
@@ -413,10 +416,11 @@ th is every other header on your den, like sparring table, reclaim left lions,
 edit details, etc. */
 
 .top, .bottom, th {
-background: #1D1D20 !important;
+background: #505050 !important;
 color: #DFDFE2 !important;
 border: none #DFDFE2 !important;
-border-radius: 10px !important; }
+border-radius: 14px;
+box-shadow: 0em 0 0.3em #000000; }
 
 /* table.left will be used by the sections on the left of the edit your details panel once open
 .inner-table .left is used by the table that displays the names of the sections of
@@ -429,7 +433,7 @@ border-radius: 2px !important;
 color: #DFDFE2 !important; }
 
 .inner-table .left {
-background: #1D1D20 !important;
+background: #505050 !important;
 border-radius: 8px !important;  }
 
 .inner-table .right {
@@ -685,12 +689,12 @@ Please do not remove credit
 }*/
 
 html, body {
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-32.webp"), default;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-32.webp"), help;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-32.webp"), wait;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-32.webp"), not-allowed;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-32.webp"), crosshair;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-32.webp"), default;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), default;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), help;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), wait;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), not-allowed;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), crosshair;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), default;
     /* just change the cursor.ico path to your location */
 } 
 
