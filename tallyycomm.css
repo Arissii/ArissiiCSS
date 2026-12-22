@@ -704,7 +704,7 @@ margin: auto;
 /*Snuhlions
 div.feature.auto.center img {
 content: url("link") !important;}
-*/
+
 html, body {
     cursor: url("https://cdn.cursors-4u.net/previews/golden-beetle-c154897e-32.webp"), default;
     cursor: url("https://cdn.cursors-4u.net/previews/golden-beetle-c154897e-32.webp"), help;
@@ -713,7 +713,8 @@ html, body {
     cursor: url("https://cdn.cursors-4u.net/previews/golden-beetle-c154897e-32.webp"), crosshair;
     cursor: url("https://cdn.cursors-4u.net/previews/golden-beetle-c154897e-32.webp"), default;
     /* just change the cursor.ico path to your location */
-} 
+/*} */
+ *{cursor: url(https://cdn.cursors-4u.net/previews/golden-beetle-c154897e-32.webp) 32 32, auto !important;}
 	
 /* CREDIT
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
