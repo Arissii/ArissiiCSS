@@ -196,7 +196,7 @@ color: #DFDFE2 !important;
 border: solid #DFDFE2 !important;
 border-radius: 12px !important;
 text-align: center !important; 
-box-shadow: inset 0em 0 1em #DFDFE2 !important; }
+box-shadow: inset 0em 0 1em #303437 !important; }
 .alert-warning {
 background: #HEX !important;
 color: #DFDFE2 !important;}
@@ -511,19 +511,19 @@ border-radius: 8px !important;}
 delete, make sure to fill in the 'CAVEID' section */
 
 a[href$="464845"]>div.cave-grid>img {
-content: url('https://imgur.com/ZUHnywe')!important;
+content: url('https://imgur.com/ZUHnywe.png')!important;
 width: 260px !important;
 height: auto !important; }
 a[href$="559690"]>div.cave-grid>img {
-content: url('https://imgur.com/S8bqtTS')!important; 
+content: url('https://imgur.com/S8bqtTS.png')!important; 
 width: 260px !important;
 height: auto !important; }
 a[href$="476507"]>div.cave-grid>img {
-content: url('https://imgur.com/NRfghbU')!important;
+content: url('https://imgur.com/NRfghbU.png')!important;
 width: 260px !important;
 height: auto !important; }
 a[href$="caveid"]>div.cave-grid>img {
-content: url('https://imgur.com/GDess5a')!important;
+content: url('https://imgur.com/GDess5a.png')!important;
 width: 260px !important;
 height: auto !important; }
 
@@ -580,7 +580,7 @@ table#pride.table .xsmall just puts the lion subtext back to its regular size, s
 .xsmalls earlier when fixing FAPA. you can remove this if you want the bigger text. */
 
 .featured-lion {
-background: url('https://i.ibb.co/xtgjLStH/IMG-9372.jpg') !important;
+background: url('https://imgur.com/VzQxPlu.jpg') !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important;
