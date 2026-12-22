@@ -375,7 +375,7 @@ view breeding requests, view user log, and view attack history buttons */
 .feature {
 background: #3A3A40 !important;
 color: #DFDFE2 !important;
-border: solid #DFDFE2 !important;
+border: none #DFDFE2 !important;
 border-radius: 8px !important;  }
 
 div.left {
@@ -392,7 +392,7 @@ Table - the background behind your table. You can make this a solid color by rep
 rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
  
 .table {
-background: #303437;
+background: #000000;
 border: none !important;
 border-color: #DFDFE2 ;
 border-collapse: separate;
@@ -413,7 +413,7 @@ edit details, etc. */
 .top, .bottom, th {
 background: #1D1D20 !important;
 color: #DFDFE2 !important;
-border: solid #DFDFE2 !important;
+border: none #DFDFE2 !important;
 border-radius: 10px !important; }
 
 /* table.left will be used by the sections on the left of the edit your details panel once open
@@ -464,7 +464,7 @@ textarea, select, button.button, a.btn.btn-default.button {background: white !im
 input, textarea, select, button.button,
 a.btn.btn-default.button {
 background: ##080809 !important;
-border: solid #DFDFE2 !important;
+border: none #DFDFE2 !important;
 border-radius: 4px !important;
 color: #DFDFE2 !important;
 text-shadow: none !important; }
