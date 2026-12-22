@@ -279,13 +279,13 @@ color: #DFDFE2 !important;
 text-shadow: 1px 1px 2px #000000;}
 
 /* ENERGY */ .progress-bar-warning { 
-background: #838383 !important;
+background: #hex !important;
 color: #1D1D20 !important;}
 /* HUNGER */ .progress-bar-danger { 
 background: #HEX !important;
 color: #1D1D20 !important;}
 /* EXP + ACHIEVEMENTS */ .progress-bar-success { 
-background: #838383 !important;
+background: #hex !important;
 color: #1D1D20 !important;}
 
 /* This is the text that reads Energy: X% */
@@ -543,21 +543,21 @@ content: url('https://imgur.com/fOAjEH4.png');
 /* a[href$="caveid"]>div.cave-grid>img {
 content: url('https://imgur.com/7Va8Zal')!important;
 width: 258px !important;
-height: 270px !important; } *
+height: 270px !important; } */
 
 
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
 content: url('https://imgur.com/VzQxPlu.jpg')!important;
 width: 260px;
-height: auto; }
+height: 120px; }
 div.cave-grid>img[src$="nestingbanner.png"] {
 	content: url('https://imgur.com/OpJJqG5.jpg')!important; 
 width: 260px;
-height: auto;}
+height: 120px;}
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
 content: url('https://imgur.com/fEGiUF3.jpg')!important;
 width: 260px;
-height: auto; }
+height: 120px; }
 
 /* This changes unsorted beetle icon */
 
