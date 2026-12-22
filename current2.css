@@ -513,19 +513,19 @@ delete, make sure to fill in the 'CAVEID' section */
 a[href$="464845"]>div.cave-grid>img {
 content: url('https://imgur.com/73gws7M.png')!important;
 width: 258px !important;
-height: auto !important; }
+height: 270px !important; }
 a[href$="559690"]>div.cave-grid>img {
 content: url('https://imgur.com/fOAjEH4')!important; 
 width: 258px !important;
-height: auto !important; }
+height: 270px !important; }
 a[href$="476507"]>div.cave-grid>img {
 content: url('https://imgur.com/NRfghbU')!important;
 width: 258px !important;
-height: auto !important; }
-a[href$="caveid"]>div.cave-grid>img {
+height: 270px !important; }
+/* a[href$="caveid"]>div.cave-grid>img {
 content: url('https://imgur.com/7Va8Zal')!important;
 width: 258px !important;
-height: auto !important; }
+height: 270px !important; } */
 
 
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
@@ -580,7 +580,7 @@ table#pride.table .xsmall just puts the lion subtext back to its regular size, s
 .xsmalls earlier when fixing FAPA. you can remove this if you want the bigger text. */
 
 .featured-lion {
-background: url('https://imgur.com/VzQxPlu.jpg') !important;
+background: url('https://imgur.com/5XsdNls.png') !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important;
