@@ -52,13 +52,13 @@ BUT I recommend repeating patterns rather than full images. */
  
 @media screen and (min-width: 601px) { 
 body {
-background: url('https://i.postimg.cc/RFC9SNZL/file-000000008c2882109be87943d6f3e40a.png') center center fixed;
+background: url('https://i.postimg.cc/rwv3Zz4K/fa5fc6d0e7de29572caaaee409c9705c066964b5a3125248f8340438f939783d-(1).jpg') center center fixed;
 background-size: 100%;
 color: #DFDFE2 ; } }
 
 @media screen and (max-width: 600px){
 body {
-background: url('https://i.postimg.cc/RFC9SNZL/file-000000008c2882109be87943d6f3e40a.png') center center fixed;
+background: url('https://i.postimg.cc/rwv3Zz4K/fa5fc6d0e7de29572caaaee409c9705c066964b5a3125248f8340438f939783d-(1).jpg') center center fixed;
 background-size: cover;
 color: #DFDFE2 ; } }
 
@@ -75,12 +75,8 @@ background: #HEX; }
 :root {
 scrollbar-color: #DFDFE2 #303437 !important;
 scrollbar-width: auto;}
- 
-/* HEADERS -
-H1 is the big header that says 'X's Den'
-H2 is not used anywhere in the default look unless you want to use it.
-H3 is used in the side bar (above the energy panel, achievement panel, etc. */
- 
+
+
 h1 {
 color: #DFDFE2  !important;
 font-size: 64px;
@@ -110,15 +106,7 @@ text-shadow: 1px 1px 2px #000000;}
  
 /* MAIN PANEL - The panel in front of your background image. Usually a solid color on Lioden.
 You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
- /*  
-.container.main {
-background: rgba(18, 18, 20, 0.3);
-border: #000000;
-box-shadow: none;
-border-radius: 8px; }
-.col-md-9 {
-background: none; } 
-*/
+
 .container.main {
 background: rgba(22, 25, 26, 0.6);
 border: #000000;
@@ -213,16 +201,7 @@ progressbar {
 background:#27272B !important;
 color: #DFDFE2 !important;}
 
-/*COMMENT BOX 
-This is a complicated one. please read carefully
-div#CommentBox is the color of the ENTIRE BOX, without comments in it. it is also the container
-.comment is the COMMENTS THEMSELVES
-If you want the flippy floppy colors, where one is a little darker than the other, DO NOT FILL IN ANYTHING FOR
-.comment ONLY FILL IN div#commentBox
-
-.input.bad is the icon to delete comments. you will be the only one to see this
-.input.bad a is the color of the x inside of it
-*/
+/*COMMENT BOX */
 
 div#commentBox {
 background: #505050 !important;
@@ -266,11 +245,7 @@ border: none !important;
 border-radius: 12px !important; 
 box-shadow: inset 0em 0 4em #303437 !important; }
 
-/*IMPRESSION / ALL PROGRESS Bars
-Unless you color the progress bars below, all progress bars will default
-to the colors you put here.
-Bars will also inherit the border-radius value from this one, so it's
-not needed to specify border-radius for all bars. */
+/*IMPRESSION / ALL PROGRESS Bars */
 .progress-bar {
 background: #DCDEDD !important; 
 background-image: url("https://www.transparenttextures.com/patterns/batthern.png");
@@ -506,39 +481,21 @@ border-radius: 8px !important;}
 
 /* If you want all your caves to have the same image, use this */
 /*
-div.cave-grid>img[src$="cavedefault.jpg"] {
-content: url('https://i.postimg.cc/LXJ63Ksh/images-steamusercontent-q.jpg')!important;
-width: 260px;
-height: 90px;
-border: none !important;
-border-radius: 8px !important;}
 
 /* If you want each of your caves to have different pictures, use these, otherwise,
 delete, make sure to fill in the 'CAVEID' section */
 
-/*
-a[href$="464845"]>div.cave-grid>img {
-content: url('https://static.lioden.com/images/items/Food/twigsnakecarcass.png')!important;
-width: 120px !important;
-height: auto !important; }
-a[href$="559690"]>div.cave-grid>img {
-content: url('https://static.lioden.com/images/items/Food/tigerfish.png')!important; 
-width: 120px !important;
-height: auto !important; }
-a[href$="476507"]>div.cave-grid>img {
-content: url('https://static.lioden.com/images/items/Other/LongfinEel.png')!important;
-width: 120px !important;
-height: auto !important; }
-*/
-
-a[href$="464845"]>div.cave-grid>img {
+a[href$="458752"]>div.cave-grid>img {
 content: url('https://i.postimg.cc/ZRYZbC58/Untitled164-20261222104142.png');
 }
-a[href$="559690"]>div.cave-grid>img {
+a[href$="511197"]>div.cave-grid>img {
 content: url('https://i.postimg.cc/vB8MYcZ5/Untitled164-20261222104224.png'); 
 }
-a[href$="476507"]>div.cave-grid>img {
+a[href$="475920"]>div.cave-grid>img {
 content: url('https://i.postimg.cc/zfF8Yn8t/Untitled164-20261222104301.png');
+}
+a[href$="519814"]>div.cave-grid>img {
+content: url('https://i.postimg.cc/DzvYmN9T/Untitled164-20261222230822.png');
 }
 /* a[href$="caveid"]>div.cave-grid>img {
 content: url('https://imgur.com/7Va8Zal')!important;
@@ -579,11 +536,6 @@ border-radius: 8px !important;}
 
 /* Use this for specific mounds to be different images, just copy/paste */
 /*
-a[href$="mound.php?id=MOUNDID"] img {
-content:url('IMG LINK') !important;
-background-size: cover;
-width: 100%;
-height: auto; }
 
 /* CAVE COMPATIBILITY
 featured-lion changes the colors behind your featured lion, literally the strip of text where 
@@ -624,15 +576,6 @@ border-bottom: none !important; }
 
 td.bottom a, th a {
 border-bottom: none !important; }
-
-/* Make containers hover
-.dynastylist:hover,
-.feature:hover,
-.cave-grid:hover,
-.mound-grid:hover {
-  background: linear-gradient(180deg, rgba(25, 25, 25, 0.1) 0%, rgba(25, 25, 25, 0.1) 100%) !important;
-  border-color: #ffffff !important;
-*/
 
 /* BOXES
 do not give the box container a background.
