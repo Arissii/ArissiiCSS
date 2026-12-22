@@ -196,7 +196,7 @@ color: #DFDFE2 !important;
 border: solid #DFDFE2 !important;
 border-radius: 12px !important;
 text-align: center !important; 
-box-shadow: inset 0em 0 1em #27272B; }
+box-shadow: inset 0em 0 1em #DFDFE2 !important; }
 .alert-warning {
 background: #HEX !important;
 color: #DFDFE2 !important;}
@@ -223,7 +223,7 @@ background: #1D1D20 !important;
 border: none !important;
 border-radius: 12px !important;
 color: #DFDFE2 !important;
-box-shadow: inset 0em 0 1em #303437; }
+box-shadow: inset 0em 0 2em #303437; }
 	
 .comment {     
 background: #HEX !important;
@@ -254,12 +254,11 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
 
 .panel {
-background-image: #1D1D20 !important;
+background: #1D1D20 !important;
 color: #DFDFE2 !important;
 border: none !important;
-border-radius: 12px !important;
-box-shadow: none !important; 
-box-shadow: inset 0em 0 1em #303437; }
+border-radius: 12px !important; 
+box-shadow: inset 0em 0 4em #303437 !important; }
 
 /*IMPRESSION / ALL PROGRESS Bars
 Unless you color the progress bars below, all progress bars will default
@@ -733,12 +732,12 @@ margin: auto;
 }*/
 
 html, body {
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), default;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), help;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), wait;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), not-allowed;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), crosshair;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), default;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), default;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), help;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), wait;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), not-allowed;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), crosshair;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), default;
     /* just change the cursor.ico path to your location */
 }
 	
