@@ -706,12 +706,12 @@ div.feature.auto.center img {
 content: url("link") !important;}
 */
 html, body {
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), default;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), help;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), wait;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), not-allowed;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), crosshair;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), default;
+    cursor: url("https://cdn.cursors-4u.net/previews/golden-beetle-c154897e-32.webp"), default;
+    cursor: url("https://cdn.cursors-4u.net/previews/golden-beetle-c154897e-32.webp"), help;
+    cursor: url("https://cdn.cursors-4u.net/previews/golden-beetle-c154897e-32.webp"), wait;
+    cursor: url("https://cdn.cursors-4u.net/previews/golden-beetle-c154897e-32.webp"), not-allowed;
+    cursor: url("https://cdn.cursors-4u.net/previews/golden-beetle-c154897e-32.webp"), crosshair;
+    cursor: url("https://cdn.cursors-4u.net/previews/golden-beetle-c154897e-32.webp"), default;
     /* just change the cursor.ico path to your location */
 } 
 	
