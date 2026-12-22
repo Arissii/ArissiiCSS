@@ -225,11 +225,11 @@ If you want the flippy floppy colors, where one is a little darker than the othe
 */
 
 div#commentBox {
-background: rgba(97, 97, 107, 0.8) !important;
+background: #505050 !important;
 border: none !important;
 border-radius: 12px !important;
 color: #DFDFE2 !important;
-box-shadow: inset 0em 0 2em #303437; }
+box-shadow: inset 0em 0 0.4em #303437; }
 	
 .comment {     
 background: #HEX !important;
@@ -264,7 +264,7 @@ background: #505050 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 12px !important; 
-box-shadow: inset 0em 0 4em #303437 !important; }
+box1-shadow: inset 0em 0 4em #303437 !important; }
 
 /*IMPRESSION / ALL PROGRESS Bars
 Unless you color the progress bars below, all progress bars will default
@@ -518,16 +518,16 @@ delete, make sure to fill in the 'CAVEID' section */
 
 a[href$="464845"]>div.cave-grid>img {
 content: url('https://imgur.com/73gws7M.png')!important;
-width: 258px !important;
-height: 270px !important; }
+width: 260px !important;
+height: 130px !important; }
 a[href$="559690"]>div.cave-grid>img {
 content: url('https://imgur.com/fOAjEH4.png')!important; 
-width: 258px !important;
-height: 270px !important; }
+width: 260px !important;
+height: 130px !important; }
 a[href$="476507"]>div.cave-grid>img {
 content: url('https://imgur.com/NRfghbU.png')!important;
-width: 258px !important;
-height: 270px !important; }
+width: 260px !important;
+height: 130px !important; }
 /* a[href$="caveid"]>div.cave-grid>img {
 content: url('https://imgur.com/7Va8Zal')!important;
 width: 258px !important;
@@ -537,15 +537,15 @@ height: 270px !important; } */
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
 content: url('https://imgur.com/VzQxPlu.jpg')!important;
 width: 260px;
-height: 128; }
+height: auto; }
 div.cave-grid>img[src$="nestingbanner.png"] {
 	content: url('https://imgur.com/OpJJqG5.jpg')!important; 
 width: 260px;
-height: 128;}
+height: auto;}
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
 content: url('https://imgur.com/fEGiUF3.jpg')!important;
 width: 260px;
-height: 128; }
+height: auto; }
 
 /* This changes unsorted beetle icon */
 
@@ -645,6 +645,7 @@ background: #1D1D20 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important;
+box-shadow: inset 0em 0 2em #303437 !important;
 padding: 5px;
 float: left;
 height: 75px;
@@ -662,6 +663,7 @@ background: #1D1D20 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important;
+box-shadow: inset 0em 0 2em #303437 !important;
 padding: 5px;
 float: right;
 height: 75px;
@@ -674,14 +676,6 @@ overflow-y: auto;
 height: 250px; }
 
 
-
-
-/* Codes made by Pandora #144118 and Kat .:Red Lion of Voltron:. #94329 
-Codes may be edited, used in commissions or for personal use
-Please do not remove credit
-*/
-
-
 /* CURSOR
 */
 /*	* {
@@ -689,12 +683,12 @@ Please do not remove credit
 }*/
 
 html, body {
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), default;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), help;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), wait;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), not-allowed;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), crosshair;
-    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-48.webp"), default;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), default;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), help;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), wait;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), not-allowed;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), crosshair;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), default;
     /* just change the cursor.ico path to your location */
 } 
 
