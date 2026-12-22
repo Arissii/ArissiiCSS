@@ -509,49 +509,53 @@ border-radius: 8px !important;}
 
 /* If you want each of your caves to have different pictures, use these, otherwise,
 delete, make sure to fill in the 'CAVEID' section */
-/*
-a[href$="CAVEID"]>div.cave-grid>img {
-content: url('IMG LINK')!important;
-width: 258px !important;
+
+a[href$="464845"]>div.cave-grid>img {
+content: url('https://imgur.com/ZUHnywe')!important;
+width: 260px !important;
 height: auto !important; }
-a[href$="CAVEID"]>div.cave-grid>img {
-content: url('IMG LINK')!important; 
-width: 258px !important;
+a[href$="559690"]>div.cave-grid>img {
+content: url('https://imgur.com/S8bqtTS')!important; 
+width: 260px !important;
 height: auto !important; }
-a[href$="CAVEID"]>div.cave-grid>img {
-content: url('IMG LINK')!important;
-width: 258px !important;
+a[href$="476507"]>div.cave-grid>img {
+content: url('https://imgur.com/NRfghbU')!important;
+width: 260px !important;
+height: auto !important; }
+a[href$="caveid"]>div.cave-grid>img {
+content: url('https://imgur.com/GDess5a')!important;
+width: 260px !important;
 height: auto !important; }
 
-/* This changes the image of each respective icon
-delete the width and height sections if you're using images that are 120 x 60*/
-/*
+
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
-content: url('IMG LINK')!important;
-width: 75px;
-height: 75px; }
+content: url('https://imgur.com/VzQxPlu.jpg')!important;
+width: 260px;
+height: auto; }
 div.cave-grid>img[src$="nestingbanner.png"] {
-	content: url('IMG LINK')!important; }
+	content: url('https://imgur.com/OpJJqG5.jpg')!important; 
+width: 260px;
+height: auto;}
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
-content: url('IMG LINK')!important;
-width: 75px;
-height: 75px; }
+content: url('https://imgur.com/fEGiUF3.jpg')!important;
+width: 260px;
+height: auto; }
 
 /* This changes unsorted beetle icon */
 
 div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('https://imgur.com/4d90MRo.gif') !important;
+content:url('https://imgur.com/5XsdNls.png') !important;
 background-size: cover;
 width: 130px;
-height: 92x;
+height: auto;
 border: none !important;
 border-radius: 8px !important;} 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
-content:url('https://imgur.com/4d90MRo.gif') !important;
+content:url('https://imgur.com/5XsdNls.png') !important;
 background-size: cover;
 width: 130px;
-height: 92x;
+height: auto;
 border: none !important;
 border-radius: 8px !important;} 
 
@@ -576,7 +580,7 @@ table#pride.table .xsmall just puts the lion subtext back to its regular size, s
 .xsmalls earlier when fixing FAPA. you can remove this if you want the bigger text. */
 
 .featured-lion {
-background: rgba(18, 18, 20, 0.0) !important;
+background: url('https://i.ibb.co/xtgjLStH/IMG-9372.jpg') !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important;
@@ -587,7 +591,7 @@ font-weight: bold;
 font-size: 14px; }
 
 img[src*="cave/default"] {
-content: url('https://imgur.com/fK7dq2B.png') !important;}
+content: url('link') !important;}
 table#pride.table, table#pride.table a, table#pride.table a:visited {
 color: #DFDFE2 !important; }
 
@@ -670,62 +674,6 @@ height: 250px; }
 Codes may be edited, used in commissions or for personal use
 Please do not remove credit
 */
-
-/* messing with dynastylist here, delete if something goes wrong 735 */
-.dynastylist {
-width: 170.5px;
-margin: auto;
-
-
-
-	/* king dynasty */
-	img[src$="den_ancestors.png"] {
-		content: url('https://imgur.com/fFP1uUO.gif')!important;
-		width: 240px;
-	height: auto;
-	border: none !important;
-	border-radius: 8px !important;
-	
-	}
-	
-	/* pride dynasty */
-	img[src$="ancestorsfem.png"] {
-		content: url('https://imgur.com/fFP1uUO.gif')!important;
-		width: 240px;
-	height: 90px;
-	border: none !important;
-	border-radius: 8px !important;
-	}
-	
-	/* achievements */
-	img[src$="den_achievements.png"] {
-		content: url('https://imgur.com/fFP1uUO.gif')!important;
-		width: 240px;
-	height: 90px;
-	border: none !important;
-	border-radius: 8px !important;
-	
-	}
-	
-	/* showcase */
-	img[src$="den_showcase.png"] {
-		content: url('https://imgur.com/fFP1uUO.gif')!important;
-		width: 240px;
-	height: 90px;
-	border: none !important;
-	border-radius: 8px !important;
-	}
-	
-	/* beetle book */
-	img[src$="den_beetlebook.png"] {
-	content: url('https://imgur.com/fFP1uUO.gif')!important;
-	width: 240px;
-	height: 90px;
-	border: none !important;
-	border-radius: 8px !important;
-	}
-
-}
 
 
 /* CURSOR
