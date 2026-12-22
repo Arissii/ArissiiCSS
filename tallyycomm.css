@@ -182,13 +182,6 @@ background: #HEX !important;
 color: #EFE9E7 !important;}
 
 
-/* CURSOR
-*/
-    {
-cursor: url('https://cdn.cursors-4u.net/previews/golden-beetle-c154897e-32.webp') 32 32, auto !important;
-}
-
-
 /* Pagedoll */
 .container.main::after {
 content: "";
@@ -711,7 +704,16 @@ margin: auto;
 /*Snuhlions
 div.feature.auto.center img {
 content: url("link") !important;}
-
+*/
+html, body {
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), default;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), help;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), wait;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), not-allowed;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), crosshair;
+    cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), default;
+    /* just change the cursor.ico path to your location */
+} 
 	
 /* CREDIT
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
