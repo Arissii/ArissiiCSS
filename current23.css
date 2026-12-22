@@ -264,7 +264,7 @@ background: #505050 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 12px !important; 
-box1-shadow: inset 0em 0 4em #303437 !important; }
+box-shadow: inset 0em 0 4em #303437 !important; }
 
 /*IMPRESSION / ALL PROGRESS Bars
 Unless you color the progress bars below, all progress bars will default
@@ -516,7 +516,7 @@ border-radius: 8px !important;}
 /* If you want each of your caves to have different pictures, use these, otherwise,
 delete, make sure to fill in the 'CAVEID' section */
 
-
+/*
 a[href$="464845"]>div.cave-grid>img {
 content: url('https://static.lioden.com/images/items/Food/twigsnakecarcass.png')!important;
 width: 120px !important;
@@ -529,20 +529,17 @@ a[href$="476507"]>div.cave-grid>img {
 content: url('https://static.lioden.com/images/items/Other/LongfinEel.png')!important;
 width: 120px !important;
 height: auto !important; }
+*/
 
-/*
 a[href$="464845"]>div.cave-grid>img {
-content: url('https://imgur.com/73gws7M.png')!important;
-width: 260px !important;
-height: 130px !important; }
+content: url('https://imgur.com/73gws7M.png');
+}
 a[href$="559690"]>div.cave-grid>img {
-content: url('https://imgur.com/fOAjEH4.png')!important; 
-width: 260px !important;
-height: 130px !important; }
+content: url('https://imgur.com/fOAjEH4.png'); 
+}
 a[href$="476507"]>div.cave-grid>img {
-content: url('https://imgur.com/NRfghbU.png')!important;
-width: 260px !important;
-height: 130px !important; }
+content: url('https://imgur.com/NRfghbU.png');
+}
 /* a[href$="caveid"]>div.cave-grid>img {
 content: url('https://imgur.com/7Va8Zal')!important;
 width: 258px !important;
@@ -695,7 +692,7 @@ height: 250px; }
 */
 /*	* {
   cursor: url('https://cdn.cursors-4u.net/previews/christmas-aurora-cursor-ffb5651f6607-06837a41-preview-128.webp') 8 8, auto !important;
-}*/
+}
 
 html, body {
     cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), default;
@@ -705,7 +702,9 @@ html, body {
     cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), crosshair;
     cursor: url("https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-64.webp"), default;
     /* just change the cursor.ico path to your location */
-} 
+/* } */
+
+ *{cursor: url(https://cdn.cursors-4u.net/previews/bone-hand-a5514fe0-32.webp) 32 32, auto !important;}
 
 /* CREDIT - no touchy this part, the code will work just fine */
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
