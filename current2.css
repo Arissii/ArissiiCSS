@@ -490,7 +490,7 @@ you can copy and paste for more caves or mounds than what's provided
 */
 
 /* This makes ALL cave images, including nesting, unsorted, etc., be the same thing */
-
+/*
 div.cave-grid>img {
 content: url('https://i.postimg.cc/LXJ63Ksh/images-steamusercontent-q.jpg')!important;
 width: 260px;
@@ -499,7 +499,7 @@ border: none !important;
 border-radius: 8px !important;}
 
 /* If you want all your caves to have the same image, use this */
-
+/*
 div.cave-grid>img[src$="cavedefault.jpg"] {
 content: url('https://i.postimg.cc/LXJ63Ksh/images-steamusercontent-q.jpg')!important;
 width: 260px;
@@ -512,19 +512,19 @@ delete, make sure to fill in the 'CAVEID' section */
 
 a[href$="464845"]>div.cave-grid>img {
 content: url('https://imgur.com/73gws7M.png')!important;
-width: 260px !important;
+width: 258px !important;
 height: auto !important; }
 a[href$="559690"]>div.cave-grid>img {
 content: url('https://imgur.com/fOAjEH4.png')!important; 
-width: 260px !important;
+width: 258px !important;
 height: auto !important; }
 a[href$="476507"]>div.cave-grid>img {
 content: url('https://imgur.com/NRfghbU.png')!important;
-width: 260px !important;
+width: 258px !important;
 height: auto !important; }
 a[href$="caveid"]>div.cave-grid>img {
 content: url('https://imgur.com/7Va8Zal.png')!important;
-width: 260px !important;
+width: 258px !important;
 height: auto !important; }
 
 
