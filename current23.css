@@ -52,13 +52,13 @@ BUT I recommend repeating patterns rather than full images. */
  
 @media screen and (min-width: 601px) { 
 body {
-background: url('https://imgur.com/CUvxq4d.png') center center fixed;
+background: url('https://i.postimg.cc/RFC9SNZL/file-000000008c2882109be87943d6f3e40a.png') center center fixed;
 background-size: 100%;
 color: #DFDFE2 ; } }
 
 @media screen and (max-width: 600px){
 body {
-background: url('https://imgur.com/CUvxq4d.png') center center fixed;
+background: url('https://i.postimg.cc/RFC9SNZL/file-000000008c2882109be87943d6f3e40a.png') center center fixed;
 background-size: cover;
 color: #DFDFE2 ; } }
 
@@ -532,13 +532,13 @@ height: auto !important; }
 */
 
 a[href$="464845"]>div.cave-grid>img {
-content: url('https://imgur.com/NRfghbU.png');
+content: url('https://i.postimg.cc/ZRYZbC58/Untitled164-20261222104142.png');
 }
 a[href$="559690"]>div.cave-grid>img {
-content: url('https://imgur.com/73gws7M.png'); 
+content: url('https://i.postimg.cc/vB8MYcZ5/Untitled164-20261222104224.png'); 
 }
 a[href$="476507"]>div.cave-grid>img {
-content: url('https://imgur.com/fOAjEH4.png');
+content: url('https://i.postimg.cc/zfF8Yn8t/Untitled164-20261222104301.png');
 }
 /* a[href$="caveid"]>div.cave-grid>img {
 content: url('https://imgur.com/7Va8Zal')!important;
@@ -547,22 +547,22 @@ height: 270px !important; } */
 
 
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
-content: url('https://imgur.com/VzQxPlu.jpg')!important;
+content: url('https://i.postimg.cc/bNnXjQ97/Untitled160-20261222095619.png')!important;
 width: 260px;
 height: 120px; }
 div.cave-grid>img[src$="nestingbanner.png"] {
-	content: url('https://imgur.com/OpJJqG5.jpg')!important; 
+	content: url('https://i.postimg.cc/NfXhw1kW/Untitled161-20261222095757.png')!important; 
 width: 260px;
 height: 120px;}
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
-content: url('https://imgur.com/fEGiUF3.jpg')!important;
+content: url('https://i.postimg.cc/HWRGKSbW/Untitled162-20261222095922.png')!important;
 width: 260px;
 height: 120px; }
 
 /* This changes unsorted beetle icon */
 
 div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('https://imgur.com/5XsdNls.png') !important;
+content:url('https://i.postimg.cc/gJcdzn2q/IMG-9519-(1).jpg') !important;
 background-size: cover;
 width: 130px;
 height: auto;
@@ -570,7 +570,7 @@ border: none !important;
 border-radius: 8px !important;} 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
-content:url('https://imgur.com/5XsdNls.png') !important;
+content:url('https://i.postimg.cc/gJcdzn2q/IMG-9519-(1).jpg') !important;
 background-size: cover;
 width: 130px;
 height: auto;
