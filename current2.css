@@ -509,7 +509,7 @@ border-radius: 8px !important;}
 
 /* If you want each of your caves to have different pictures, use these, otherwise,
 delete, make sure to fill in the 'CAVEID' section */
-
+/*
 a[href$="464845"]>div.cave-grid>img {
 content: url('https://imgur.com/73gws7M.png')!important;
 width: 258px !important;
