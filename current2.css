@@ -512,19 +512,20 @@ delete, make sure to fill in the 'CAVEID' section */
 
 a[href$="464845"]>div.cave-grid>img {
 content: url('https://imgur.com/73gws7M.png')!important;
-width: 255px !important;
+width: 258px !important;
 height: auto !important; }
+/*
 a[href$="559690"]>div.cave-grid>img {
-content: url('https://imgur.com/fOAjEH4.png')!important; 
-width: 255px !important;
+content: url('https://imgur.com/fOAjEH4')!important; 
+width: 258px !important;
 height: auto !important; }
 a[href$="476507"]>div.cave-grid>img {
-content: url('https://imgur.com/NRfghbU.png')!important;
-width: 255px !important;
+content: url('https://imgur.com/NRfghbU')!important;
+width: 258px !important;
 height: auto !important; }
 a[href$="caveid"]>div.cave-grid>img {
-content: url('https://imgur.com/7Va8Zal.png')!important;
-width: 255px !important;
+content: url('https://imgur.com/7Va8Zal')!important;
+width: 258px !important;
 height: auto !important; }
 
 
