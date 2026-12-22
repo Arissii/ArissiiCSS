@@ -73,7 +73,7 @@ background: #HEX;}
 background: #HEX; } 
 /* first number is thumb, second is track, firefox only */
 :root {
-scrollbar-color: #DFDFE2 #5B7E7A !important;
+scrollbar-color: #DFDFE2 #303437 !important;
 scrollbar-width: auto;}
  
 /* HEADERS -
@@ -118,7 +118,7 @@ border-radius: 8px; }
 background: none; } 
 */
 .container.main {
-background: radial-gradient(circle,rgba(242, 242, 242, 0.68) 0%, rgba(91, 126, 122, 0.59) 100%);
+background: rgba(22, 25, 26, 0.5);
 border: #000000;
 box-shadow: none;
 border-radius: 8px; }
@@ -175,7 +175,7 @@ border-top: none !important; }
 /* Bookmark Bar - aka breadcrumb, this is where your link path is shown */
 
 .breadcrumb {
-background: #DCDEDD !important;
+background: #1D1D20 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important;} 
@@ -191,54 +191,21 @@ and danger the same color for best results
 (quick notice maybe? more research)*/
  
 .alert {
-background: rgba(220, 222, 221, 0.6) !important;
+background:#27272B !important;
 color: #DFDFE2 !important;
-border: none !important;
-border-radius: 6px !important;
-text-align: center !important;  }
+border: solid #DFDFE2 !important;
+border-radius: 12px !important;
+text-align: center !important; 
+box-shadow: inset 0em 0 1em #27272B; }
 .alert-warning {
 background: #HEX !important;
-color: #HEX !important;}
+color: #DFDFE2 !important;}
 .alert-danger {
 background: #HEX !important;
-color: #HEX !important;}
+color: #DFDFE2 !important;}
 .alert-success {
 background: #HEX !important;
-color: #HEX !important;}
-
-
-
-
-/* PAGEDOLL */ /*
-.container.main::after {
-    background-image: url('https://static.wikia.nocookie.net/residentevil/images/1/1d/LeonRE2RemakeRender.png/revision/latest?cb=20240316223204.png');
-    background-size: 100% !important;
-    background-repeat: no-repeat !important;
-    position: fixed;
-    display: block;
-    height: 150px;
-    width: 150px;
-    right: 10px;
-    bottom: -45px;
-    pointer-events:none;
-    z-index: 100;}
-*/
-/* pagedoll */
-.container.main::after {
-content: "";
-background-image: url('https://static.wikia.nocookie.net/residentevil/images/1/1d/LeonRE2RemakeRender.png/revision/latest?cb=20240316223204.png');
-background-size: cover;
-position: fixed;
-display: block;
-height:200px;
-width:200px;
-right: 10px;
-bottom: 0rem;
-z-index: 100;
-pointer-events:none;
-}
-
-
+color: #DFDFE2 !important;}
 
 /*COMMENT BOX 
 This is a complicated one. please read carefully
@@ -252,10 +219,11 @@ If you want the flippy floppy colors, where one is a little darker than the othe
 */
 
 div#commentBox {
-background: #567673 !important;
+background: #1D1D20 !important;
 border: none !important;
 border-radius: 12px !important;
-color: #DFDFE2 !important;}
+color: #DFDFE2 !important;
+box-shadow: inset 0em 0 1em #303437; }
 	
 .comment {     
 background: #HEX !important;
@@ -268,10 +236,10 @@ text-align: center !important;}
 color: #DFDFE2 !important; }
 
 input.bad {
-background: #FEFFFF !important;
-color: #DFDFE2 !important;}
+background: #BFBFC5 !important;
+color: #27272B !important;}
 input.bad a {
-color: #DFDFE2 !important; }
+color: #27272B !important; }
 
 table#player.table hr {
 display: none !important; }
@@ -286,21 +254,12 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
 
 .panel {
-background-image: url("https://imgur.com/fK7dq2B.png") !important;
+background-image: #1D1D20 !important;
 color: #DFDFE2 !important;
 border: none !important;
-border-radius: 8px !important;
-box-shadow: none !important;  }
-
-/* THIS IS FOR GIFS, USE background-image */
-/*
-.panel {
-background-image: url("https://imgur.com/undefined") !important;
-color: #DFDFE2 !important;
-border: none !important;
-border-radius: 8px !important;
-box-shadow: none !important;  }
-*/
+border-radius: 12px !important;
+box-shadow: none !important; 
+box-shadow: inset 0em 0 1em #303437; }
 
 /*IMPRESSION / ALL PROGRESS Bars
 Unless you color the progress bars below, all progress bars will default
@@ -314,22 +273,22 @@ border-radius: 6px !important;
 color: #DFDFE2 !important;}
 
 /* ENERGY */ .progress-bar-warning { 
-background: #HEX !important;
-color: #HEX !important;}
+background: #BFBFC5 !important;
+color: #1D1D20 !important;}
 /* HUNGER */ .progress-bar-danger { 
 background: #HEX !important;
-color: #HEX !important;}
+color: #1D1D20 !important;}
 /* EXP + ACHIEVEMENTS */ .progress-bar-success { 
-background: #HEX !important;
-color: #HEX !important;}
+background: #BFBFC5 !important;
+color: #1D1D20 !important;}
 
 /* This is the text that reads Energy: X% */
 .progress div {
-color: #DFDFE2 !important; }
+color: #1D1D20 !important; }
 
 /* This is the background of the progress bars, aka the empty part. */
 .progress {
-background:  #334745;
+background:  #1D1D20;
 color: #DFDFE2 !important;
 border-radius: 6px !important;  }
  
@@ -342,51 +301,51 @@ s-chat-message_timestamp is the text that says how recently a message was posted
 */
  
 .s-chat-message:nth-child(even) {
-    background: rgba(220, 222, 221, 0.6) !important;
+    background: #303437 !important;
 	color: #DFDFE2 !important;
     border: none !important; }
 .s-chat-message:nth-child(odd) {
-background-color: rgba(220, 222, 221, 0.8) !important;
+background-color: #27272B !important;
 color: #DFDFE2 !important; }
 .s-chat-message__pinned {
-    background: rgba(220, 222, 221, 0.99) !important;
-    color: #HEX !important;
+    background: #1D1D20 !important;
+    color: #DFDFE2 !important;
     border: none !important; }
 .s-chat-message_timestamp {
-    color: #HEX !important; }
+    color: #BFBFC5 !important; }
 
 	#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
-		background-color: #HEX !important;
-		border-left: 6px solid #HEX !important;
-		color: #HEX !important;
+		background-color: #1D1D20 !important;
+		border-left: 6px solid #303437 !important;
+		color: #DFDFE2 !important;
 		border-top-right-radius: 5px !important;
 		border-bottom-right-radius: 5px !important;
 	}
 .s-chat-message.s-chat-message_mention a, .s-chat-message.s-chat-message_mention a:visited {
-color: #HEX !important; }
+color: #DFDFE2 !important; }
    
 div#chatMessageContainer {
     border: none !important; }
 button#label_currentChannel {
-    background: #HEX !important;
-    color: #HEX !important;
+    background: #1D1D20 !important;
+    color: #DFDFE2 !important;
 border: none !important;
 border-radius: 5px !important; }
 
 div#lblCharacterCounter {
-color: #HEX !important; }
+color: #DFDFE2 !important; }
 
 .s-chat-sidebar #fraChatChannelMenu,
 button.channelSwitcher, button.channelSwitcher.active {
-    background: #HEX !important;
-    color: #HEX !important;
+    background: #1D1D20 !important;
+    color: #DFDFE2 !important;
 border: none !important;
 border-radius: 5px !important;
 box-shadow: none !important; }
 
 
 #fra_chatContainer .channelMenu .channelSwitcher:hover {
-		background: #HEX;}
+		background: #1D1D20;}
 html.nolayout {
 background: none !important; }
 
@@ -395,12 +354,12 @@ Keep border-top on div.emoteList.active::before as none, otherwise you'll
 have a super weird gap between the emotelist and the little triangle*/
 
 div.emoteList.active {
-  background: #HEX !important;
-  border: 1px solid #HEX !important;
+  background: #1D1D20 !important;
+  border: 1px solid #DFDFE2 !important;
   box-shadow: none !important;
 }
 div.emoteList.active::before {
-background: #HEX
+background: #1D1D20
 border-top: none !important;
 border: 1px solid #HEX !important; }
 
@@ -412,13 +371,13 @@ div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
 view breeding requests, view user log, and view attack history buttons */
  
 .feature {
-background: rgba(220, 222, 221, 0.9) !important;
+background: radial-gradient(circle,rgba(48, 52, 55, 1) 0%, rgba(8, 8, 9, 1) 100%) !important;
 color: #DFDFE2 !important;
-border: 3px dashed #FEFFFF !important;
+border: solid #DFDFE2 !important;
 border-radius: 8px !important;  }
 
 div.left {
-background: rgba(220, 222, 221, 0.6) !important;
+background: radial-gradient(circle,rgba(48, 52, 55, 1) 0%, rgba(8, 8, 9, 1) 100%) !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important; }
@@ -431,7 +390,7 @@ Table - the background behind your table. You can make this a solid color by rep
 rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
  
 .table {
-background: rgba(174, 194, 182, 0.55);
+background: radial-gradient(circle,rgba(48, 52, 55, 1) 0%, rgba(8, 8, 9, 1) 100%);
 border: solid !important;
 border-color: #DFDFE2 ;
 border-collapse: separate;
@@ -443,23 +402,17 @@ border-radius: 8px; }
 font-weight: bold;
 }
 
-/*
-.table {
-background: url("https://imgur.com/4d90MRo.gif");
-border: none !important;
-border-collapse: separate;
-border-radius: 0px; }
-*/
+
 /* .top is where your king's name is displayed
 .bottom is where your number of mutations within your pride is displayed
 th is every other header on your den, like sparring table, reclaim left lions,
 edit details, etc. */
 
 .top, .bottom, th {
-background: #5B7E7A !important;
+background: #1D1D20 !important;
 color: #DFDFE2 !important;
-border: none !important;
-border-radius: 8px !important; }
+border: solid #DFDFE2 !important;
+border-radius: 10px !important; }
 
 /* table.left will be used by the sections on the left of the edit your details panel once open
 .inner-table .left is used by the table that displays the names of the sections of
@@ -467,16 +420,16 @@ info about your den, like your territory, your king's stats, etc.
 .inner-table .right is used by the boxes next to the king's info, that displays the actual info. */
  
 .table .left {
-background: #5B7E7A;
+background: #27272B;
 border-radius: 2px !important;
 color: #DFDFE2 !important; }
 
 .inner-table .left {
-background: #334745 !important;
+background: rgba(39, 39, 43, 0.7) !important;
 border-radius: 8px !important;  }
 
 .inner-table .right {
-background: rgba(220, 222, 221, 0.6) !important;
+background: rgba(39, 39, 43, 0.7) !important;
 border-radius: 8px !important; 
 color: #DFDFE2 !important; } 
 
@@ -498,7 +451,7 @@ border-radius: 50%; }
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 display: none;}
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
-content: url('https://cdn-icons-png.flaticon.com/128/2862/2862478.png'); }
+content: url('https://i.postimg.cc/9fgtR11s/fast.png'); }
  
 /* TEXT BOXES & BUTTONS -
 you can separate them, just by copy and pasting names and the css code behind it
@@ -508,8 +461,8 @@ textarea, select, button.button, a.btn.btn-default.button {background: white !im
  
 input, textarea, select, button.button,
 a.btn.btn-default.button {
-background: rgba(18, 18, 20, 1) !important;
-border: none !important;
+background: radial-gradient(circle,rgba(48, 52, 55, 1) 0%, rgba(8, 8, 9, 1) 100%) !important;
+border: solid #DFDFE2 !important;
 border-radius: 4px !important;
 color: #DFDFE2 !important;
 text-shadow: none !important; }
@@ -518,7 +471,7 @@ text-shadow: none !important; }
  
 .cave-grid,
 .mound-grid {
-background: rgba(18, 18, 20, 0.5) !important;
+background: radial-gradient(circle,rgba(48, 52, 55, 1) 0%, rgba(8, 8, 9, 1) 100%) !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important; }
@@ -676,61 +629,39 @@ height: 250px; }
    
 .Box1 {
 float: left;
-background: #5B7E7A !important;
+background: #1D1D20 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important;
 padding: 5px;
 float: left;
 height: 75px;
-width: 100%;
+width: 45%;
 overflow: hidden;
-margin-bottom: 15px;
+margin-bottom: 10px;
 transition: 1s }   
 .Box1:hover {
 overflow-y: auto;
 height: 250px; }
-   
+/* second half box */	
 .Box2 {
 float: right;
-background: url("https://imgur.com/fK7dq2B.png") !important;
+background: #1D1D20 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 8px !important;
 padding: 5px;
 float: right;
 height: 75px;
-width: 30%;
+width: 45%;
 overflow: hidden;
 margin-bottom: 10px;
 transition: 1s }   
 .Box2:hover {
 overflow-y: auto;
 height: 250px; }
-	
-.Box3 {
-float: right;
-background: #5B7E7A !important;
-color: #DFDFE2 !important;
-border: ridge !important;
-border-radius: 8px !important;
-padding: 5px;
-float: right;
-height: 75px;
-width: 65%;
-overflow: hidden;
-margin-bottom: 10px;
-transition: 1s }   
-.Box3:hover {
-overflow-y: auto;
-height: 250px; }
 
 
-/* Html? */
-/* Code from https://stackoverflow.com/questions/24154666/background-size-cover-not-working-on-ios/43058483#43058483 */
-
-
-/* King Dynasty and stuff */
 
 
 /* Codes made by Pandora #144118 and Kat .:Red Lion of Voltron:. #94329 
