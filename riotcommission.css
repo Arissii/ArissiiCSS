@@ -519,7 +519,7 @@ height: 120px; }
 /* This changes unsorted beetle icon */
 
 div.mound-grid>img[src$="beetleunsorted.png"] {
-content:url('https://i.postimg.cc/gJcdzn2q/IMG-9519-(1).jpg') !important;
+content:url('https://i.postimg.cc/m2hcKWgf/Wawaw-Imgur.jpg') !important;
 background-size: cover;
 width: 130px;
 height: auto;
@@ -527,7 +527,7 @@ border: none !important;
 border-radius: 8px !important;} 
 /* this changes ALL beetle mounds to be the same image */
 div.mound-grid>img[src$="beetlemound.png"] {
-content:url('https://i.postimg.cc/gJcdzn2q/IMG-9519-(1).jpg') !important;
+content:url('https://i.postimg.cc/m2hcKWgf/Wawaw-Imgur.jpg') !important;
 background-size: cover;
 width: 130px;
 height: auto;
