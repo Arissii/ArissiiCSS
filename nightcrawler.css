@@ -285,27 +285,27 @@ background:  rgba(53, 91, 120, 0.0);
 color: #DAEEFB !important;
 border-radius: 6px !important;  }
 
-/* CHAT NEW */
+/* CHAT NEW 
 
-.s-chat-message:nth-child(even) /* Even Numbered Messages */ {
+.s-chat-message:nth-child(even) /* Even Numbered Messages * {
 	background: #355B78 !important;
         color: #ffffff !important;
 	border: none !important
 }
 
-.s-chat-message:nth-child(odd) /* Odd Numbered Messages */ {
+.s-chat-message:nth-child(odd) /* Odd Numbered Messages * {
 	background: #355B78 !important;
         color: #ffffff !important;
 	border: none !important
 }
 
-.s-chat-message__pinned /* Pinned Message */ {
+.s-chat-message__pinned /* Pinned Message * {
 	background: #171617;
 	color: #ffffff !important;
 	border: none !important
 }
 
-.s-chat-message_timestamp /* Timestamps */ {
+.s-chat-message_timestamp /* Timestamps * {
 	color: #ffffff !important;
 }
 
@@ -315,7 +315,7 @@ div#chatMessageContainer {
 	
 }
 
-button#label_currentChannel /* Channel Button ie. Main, Sales */ {
+button#label_currentChannel /* Channel Button ie. Main, Sales * {
 	background: #171617;
 	color: #ffffff !important;	
 	border: solid #000000 2px !important;
@@ -328,7 +328,7 @@ i had to change this due to issues.
 .s-chat-message_mention  - controls when you get pinged.
 .s-chat-message__pinned - the pinned message
 s-chat-message_timestamp - the text that says how recently a message was posted */
-/* 
+ 
 .s-chat-message:nth-child(even) {
     background: #355B78 !important;
 	color: #DAEEFB !important;
@@ -400,10 +400,9 @@ div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
 view breeding requests, view user log, and view attack history buttons */
  
 .feature {
-background: rgba(53, 91, 120, 1) !important;
+background: rgba(53, 91, 120, 0.8) !important;
 color: #DAEEFB !important;
-border: 3px none #DAEEFB !important;
-border-radius: 8px !important;  }
+border: 3px none !important; }
 
 div.left {
 background: #355B78 !important;
