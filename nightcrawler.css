@@ -246,7 +246,7 @@ margin-top: 10px !important; }
 For gifs, use background-image */
 
 .panel {
-background: url("https://imgur.com/nTwbgYu.png") !important;
+background: rgba(53, 91, 120, 0.8) !important;
 color: #DAEEFB !important;
 border: none !important;
 border-radius: 8px !important;
@@ -381,7 +381,7 @@ font-size: 14px !important; }
 Table - the background behind your table. */
  
 .table {
-background:  url('https://imgur.com/DlYzj2J.png') !important;
+background:  rgba(53, 91, 120, 0.8) !important;
 border: solid !important;
 border-color: #DAEEFB ;
 border-collapse: separate;
@@ -444,7 +444,7 @@ table#player img {
 opacity: 1.0;
 border-radius: 50%; }
 
-/* LIODEN LOGO REPLACER - 192x120 */
+/* LIODEN LOGO REPLACER - 192x120 *
    
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 display: none;}
