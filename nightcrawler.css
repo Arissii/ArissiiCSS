@@ -21,7 +21,7 @@ Atticus (#198107)
 
 /* BORDERS 
 
-Solid Dotted Dashed Double Groove Ridge Inset Outset Hidden None  */
+Solid none Dashed Double Groove Ridge Inset Outset Hidden None  */
 
  
 /* FONTS  */
@@ -138,7 +138,7 @@ border-radius: 8px !important; }
 .navbar li a:hover {
 background: #355B78 !important;
 color: #DAEEFB !important; 
-border: 2px dotted #DAEEFB !important; }
+border: 2px none #DAEEFB !important; }
 
 /* Mobile nabvar - (keep it clean)
 toggle is the button that opens the navbar
@@ -365,7 +365,7 @@ view breeding requests, view user log, and view attack history buttons */
 .feature {
 background: rgba(53, 91, 120, 1) !important;
 color: #DAEEFB !important;
-border: 3px dashed #DAEEFB !important;
+border: 3px none #DAEEFB !important;
 border-radius: 8px !important;  }
 
 div.left {
@@ -383,7 +383,7 @@ Table - the background behind your table. */
 .table {
 background:  rgba(53, 91, 120, 0.8) !important;
 border: solid !important;
-border-color: #DAEEFB ;
+border-color: #B6DDF7 ;
 border-collapse: separate;
 border-radius: 8px; }
 
@@ -460,8 +460,8 @@ textarea, select, button.button, a.btn.btn-default.button {background: white !im
 input, textarea, select, button.button,
 a.btn.btn-default.button {
 background: #254055 !important;
-border: dotted #DAEEFB !important;
-border-radius: 4px !important;
+border: solid #B6DDF7 !important;
+border-radius: 8px !important;
 color: #DAEEFB !important;
 text-shadow: none !important; }
  
@@ -649,7 +649,7 @@ margin: auto;
 
 	/* king dynasty */
 	img[src$="den_ancestors.png"] {
-		content: url('link')!important;
+		content: url('https://imgur.com/CTeGvFY.png')!important;
 		width: 240px;
 	height: 90;
 	border: none !important;
@@ -659,7 +659,7 @@ margin: auto;
 	
 	/* pride dynasty */
 	img[src$="ancestorsfem.png"] {
-		content: url('link')!important;
+		content: url('https://i.postimg.cc/SxgH0ZbS/Cos-Info-Nightcrawler-Default-Costume-Icon.webp')!important;
 		width: 240px;
 	height: 90px;
 	border: none !important;
@@ -668,7 +668,7 @@ margin: auto;
 	
 	/* achievements */
 	img[src$="den_achievements.png"] {
-		content: url('link')!important;
+		content: url('https://imgur.com/CTeGvFY.png')!important;
 		width: 240px;
 	height: 90px;
 	border: none !important;
@@ -678,7 +678,7 @@ margin: auto;
 	
 	/* showcase */
 	img[src$="den_showcase.png"] {
-		content: url('link')!important;
+		content: url('https://i.postimg.cc/SxgH0ZbS/Cos-Info-Nightcrawler-Default-Costume-Icon.webp')!important;
 		width: 240px;
 	height: 90px;
 	border: none !important;
@@ -687,7 +687,7 @@ margin: auto;
 	
 	/* beetle book */
 	img[src$="den_beetlebook.png"] {
-	content: url('link')!important;
+	content: url('https://imgur.com/CTeGvFY.png')!important;
 	width: 240px;
 	height: 90px;
 	border: none !important;
@@ -700,10 +700,10 @@ margin: auto;
 /* event images */
 /*Snuhlions*/
 div.feature.auto.center img {
-content: url("link") !important;}
+content: url("https://imgur.com/DlYzj2J.png") !important;}
 
 /* CURSOR */
-*{cursor: url(https://cdn.cursors-4u.net/css-previews/animated-nightcrawler-x-men-7b8822d8-css.webp') 14 14, auto !important;}
+*{cursor: url('https://cdn.cursors-4u.net/css-previews/animated-nightcrawler-x-men-7b8822d8-css.webp') 14 14, auto !important;}
 
 
 /* CREDIT - no touchy this part, the code will work just fine */
