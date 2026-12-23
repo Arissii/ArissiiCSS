@@ -21,7 +21,7 @@ Atticus (#198107)
 
 /* BORDERS 
 
-Solid none Dashed Double Groove Ridge Inset Outset Hidden None  */
+none none Dashed Double Groove Ridge Inset Outset Hidden None  */
 
  
 /* FONTS  */
@@ -310,7 +310,7 @@ border-radius: 6px !important;  }
 }
 
 div#chatMessageContainer {
-	border: solid #000000 1px !important;
+	border: none #000000 1px !important;
 	box-shadow: 2px 2px 1px #000000 !important;
 	
 }
@@ -318,7 +318,7 @@ div#chatMessageContainer {
 button#label_currentChannel /* Channel Button ie. Main, Sales * {
 	background: #171617;
 	color: #ffffff !important;	
-	border: solid #000000 2px !important;
+	border: none #000000 2px !important;
 	border-radius: 5px !important;
 
 
@@ -345,7 +345,7 @@ color: #DAEEFB !important; }
 
 	#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
 		background-color: #DAEEFB !important;
-		border-left: 6px solid #171617 !important;
+		border-left: 6px none #171617 !important;
 		color: #DAEEFB !important;
 		border-top-right-radius: 5px !important;
 		border-bottom-right-radius: 5px !important;
@@ -384,13 +384,13 @@ have a super weird gap between the emotelist and the little triangle*/
 
 div.emoteList.active {
   background: #171617 !important;
-  border: 1px solid #171617 !important;
+  border: 1px none #171617 !important;
   box-shadow: none !important;
 }
 div.emoteList.active::before {
 background: #171617;
 border-top: none !important;
-border: 1px solid #HEX !important; }
+border: 1px none #HEX !important; }
 
 
 
@@ -418,7 +418,7 @@ Table - the background behind your table. */
  
 .table {
 background:  rgba(53, 91, 120, 0.8) !important;
-border: solid !important;
+border: none !important;
 border-color: #B6DDF7 ;
 border-collapse: separate;
 border-radius: 8px; }
@@ -496,7 +496,7 @@ textarea, select, button.button, a.btn.btn-default.button {background: white !im
 input, textarea, select, button.button,
 a.btn.btn-default.button {
 background: #254055 !important;
-border: solid #B6DDF7 !important;
+border: none #B6DDF7 !important;
 border-radius: 8px !important;
 color: #DAEEFB !important;
 text-shadow: none !important; }
