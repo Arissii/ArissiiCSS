@@ -272,7 +272,65 @@ color: #1D1D20 !important; }
 background:  #1D1D20;
 color: #DFDFE2 !important;
 border-radius: 6px !important;  }
- 
+
+/* chat new */
+
+.s-chat-message:nth-child(even) /* Even Numbered Messages */ {
+	background: #1D1D20 !important;
+        color: #DFDFE2 !important;
+	border: none !important
+}
+
+.s-chat-message:nth-child(odd) /* Odd Numbered Messages */ {
+	background: #252525 !important;
+        color: #DFDFE2 !important;
+	border: none !important
+}
+
+.s-chat-message__pinned /* Pinned Message */ {
+	background: #1D1D20;
+	color: #DFDFE2 !important;
+	border: none !important
+}
+
+	#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+		background-color: #1D1D20 !important;
+		border-left: 6px solid #303437 !important;
+		color: #DFDFE2 !important;
+		border-top-right-radius: 5px !important;
+		border-bottom-right-radius: 5px !important;
+
+.s-chat-message_timestamp /* Timestamps */ {
+	color: #BFBFC5 !important;
+}
+
+div#chatMessageContainer {
+	border: none !important;
+	
+}
+
+button#label_currentChannel /* Channel Button ie. Main, Sales */ {
+	background: #1D1D20;
+	color: #DFDFE2 !important;	
+	border: none !important;
+	border-radius: 5px !important;
+
+.s-chat-sidebar #fraChatChannelMenu,
+button.channelSwitcher, button.channelSwitcher.active {
+background: #1D1D20 !important;
+color: #DFDFE2 !important;
+border: none !important;
+border-radius: 5px !important;
+box-shadow: none !important; }
+
+#fra_chatContainer .channelMenu .channelSwitcher:hover {
+		background: #1D1D20;}
+html.nolayout {
+background: none !important; }
+
+
+
+
 /* CHAT 
 i had to change this due to issues.
 .s-chat-message controls backgrounds of chat, both even and odd, odd is the first
