@@ -38,12 +38,12 @@ Solid Dotted Dashed Double Groove Ridge Inset Outset Hidden None  */
  
 /* FONTS - Import from Google Fonts */
  
-@import url('https://fonts.googleapis.com/css2?family=Boogaloo&family=DynaPuff:wght@400..700&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Manufacturing+Consent&family=Oswald:wght@200..700&family=Patrick+Hand&display=swap');
-body {font-family: "Manufacturing Consent", system-ui;}
+@import url('https://fonts.googleapis.com/css2?family=Boogaloo&family=DynaPuff:wght@400..700&family=IM+Fell+English+SC&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Manufacturing+Consent&family=Oswald:wght@200..700&family=Patrick+Hand&display=swap');
+body {font-family: "Oswald", sans-serif;}
  
-.topbar {font-family: "Manufacturing Consent", system-ui;}
+.topbar {font-family: "Oswald", sans-serif;}
  
-.navbar {font-family: "Manufacturing Consent", system-ui;}
+.navbar {font-family: "Oswald", sans-serif;}
 
 /* BACKGROUNDS 
 The first one is for PC, the second is for mobile. You can also use an image in the second one
@@ -52,13 +52,13 @@ BUT I recommend repeating patterns rather than full images. */
  
 @media screen and (min-width: 601px) { 
 body {
-background: url('https://i.postimg.cc/rwv3Zz4K/fa5fc6d0e7de29572caaaee409c9705c066964b5a3125248f8340438f939783d-(1).jpg') center center fixed;
+background: url('https://i.ibb.co/bg8F4rtP/IMG-9656.jpg') center center fixed;
 background-size: 100%;
 color: #DFDFE2 ; } }
 
 @media screen and (max-width: 600px){
 body {
-background: url('https://i.postimg.cc/rwv3Zz4K/fa5fc6d0e7de29572caaaee409c9705c066964b5a3125248f8340438f939783d-(1).jpg') center center fixed;
+background: url('https://i.ibb.co/bg8F4rtP/IMG-9656.jpg') center center fixed;
 background-size: cover;
 color: #DFDFE2 ; } }
 
@@ -239,7 +239,7 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
 
 .panel {
-background: #505050 !important;
+background: #292929 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 12px !important; 
@@ -352,7 +352,7 @@ div.left controls BOTH the dynasty, achievements, showcase, beetle book AND
 view breeding requests, view user log, and view attack history buttons */
  
 .feature {
-background: #3A3A40 !important;
+background: #292929 !important;
 color: #DFDFE2 !important;
 border: none #DFDFE2 !important;
 border-radius: 8px !important;  }
@@ -434,7 +434,7 @@ border-radius: 50%; }
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 display: none;}
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
-content: url('https://i.postimg.cc/9fgtR11s/fast.png'); }
+content: url('https://i.postimg.cc/4yQGWqGN/IMG-9654.png'); }
  
 /* TEXT BOXES & BUTTONS -
 you can separate them, just by copy and pasting names and the css code behind it
