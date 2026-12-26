@@ -239,7 +239,7 @@ on the right side of your page, so where your exp, impression, etc. bars
 are contained, where your event currency is displayed, etc. */
 
 .panel {
-background: #292929 !important;
+background: #333333 !important;
 color: #DFDFE2 !important;
 border: none !important;
 border-radius: 12px !important; 
@@ -247,7 +247,7 @@ box-shadow: inset 0em 0 4em #303437 !important; }
 
 /*IMPRESSION / ALL PROGRESS Bars */
 .progress-bar {
-background: #DCDEDD !important; 
+background: #999999 !important; 
 background-image: url("https://www.transparenttextures.com/patterns/batthern.png");
 border-radius: 6px !important;
 color: #DFDFE2 !important;
