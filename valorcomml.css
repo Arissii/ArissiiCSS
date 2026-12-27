@@ -594,7 +594,7 @@ border-bottom: none !important; }
 /* Most of this template was done by by katie(#106445) & jester(#187561), huge thanks to jester for helping me learn! */
  
 .breadcrumb::after {
-content: "by Arissi (#522711)";
+content: "by Arissi (#522711)" !important;
 color: #E9F0E5 !important;
 position: absolute;
 right: 15%;
