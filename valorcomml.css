@@ -595,7 +595,7 @@ border-bottom: none !important; }
  
 .breadcrumb::after {
 content: "by Arissi (#522711)";
-color: #E9F0E5;
+color: #E9F0E5 !important;
 position: absolute;
 right: 15%;
 z-index: 100; }
